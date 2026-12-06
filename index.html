@@ -125,23 +125,37 @@ a{color:#d66c00}
 <p>© 2026 Md. Robiul Islam</p>
 <p>Personal & Professional Website</p>
 </footer>
-  ```html
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 <section class="social-section">
   <h2>Let's Connect</h2>
-  <p>Follow me on social media and stay connected.</p>
+  <p>Follow me on social media</p>
 
   <div class="social-links">
-    <a href="https://www.facebook.com/md.robiul.islam.61117" target="_blank">Facebook Profile</a>
+    <a href="https://www.facebook.com/md.robiul.islam.61117" target="_blank">
+      <i class="fa-brands fa-facebook"></i> Facebook Profile
+    </a>
 
-    <a href="https://www.facebook.com/robiulislam454090" target="_blank">Facebook Page</a>
+    <a href="https://www.facebook.com/robiulislam454090" target="_blank">
+      <i class="fa-brands fa-facebook"></i> Facebook Page
+    </a>
 
-    <a href="https://www.instagram.com/rabiulislam8000" target="_blank">Instagram</a>
+    <a href="https://www.instagram.com/rabiulislam8000" target="_blank">
+      <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
 
-    <a href="https://youtube.com/@robiulislam-96" target="_blank">YouTube</a>
+    <a href="https://youtube.com/@robiulislam-96" target="_blank">
+      <i class="fa-brands fa-youtube"></i> YouTube
+    </a>
 
-    <a href="https://www.tiktok.com/@robiulislam3341" target="_blank">TikTok</a>
+    <a href="https://www.tiktok.com/@robiulislam3341" target="_blank">
+      <i class="fa-brands fa-tiktok"></i> TikTok
+    </a>
 
-    <a href="https://www.threads.com/@rabiulislam8000" target="_blank">Threads</a>
+    <a href="https://www.threads.com/@rabiulislam8000" target="_blank">
+      <i class="fa-brands fa-threads"></i> Threads
+    </a>
   </div>
 </section>
 
@@ -149,7 +163,6 @@ a{color:#d66c00}
 .social-section {
   text-align: center;
   padding: 35px 15px;
-  margin: 25px auto;
   border-radius: 18px;
   background: linear-gradient(135deg, #f5f7ff, #e8f0ff);
 }
@@ -157,12 +170,6 @@ a{color:#d66c00}
 .social-section h2 {
   color: #173b70;
   font-size: 28px;
-  margin-bottom: 10px;
-}
-
-.social-section p {
-  color: #555;
-  margin-bottom: 22px;
 }
 
 .social-links {
@@ -173,20 +180,26 @@ a{color:#d66c00}
 }
 
 .social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   text-decoration: none;
   color: white;
   background: #1769aa;
-  padding: 12px 20px;
+  padding: 13px 19px;
   border-radius: 25px;
   font-weight: bold;
-  transition: 0.3s;
+}
+
+.social-links a i {
+  font-size: 20px;
 }
 
 .social-links a:hover {
-  background: #102f59;
   transform: translateY(-3px);
+  opacity: 0.85;
 }
 </style>
-```
+
 </body>
 </html>
