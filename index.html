@@ -357,15 +357,7 @@ footer span{
 <p class="note">এই অংশে ভবিষ্যতে আপনার নির্দিষ্ট পুরস্কার, স্বীকৃতি ও উল্লেখযোগ্য অর্জন যোগ করা যাবে।</p>
 </section>
 
-<section id="gallery">
-<h2>ফটো গ্যালারি | Photo Gallery</h2>
-  
-<a href="Warm Autumn Portrait in a Colorful Park.png" download>
-  <img onclick="openPhoto(event, this.src)" src="Warm Autumn Portrait in a Colorful Park.png" alt="Robiul Islam portrait">
-</a>
-<a href="Modern Corridor Portrait with Smiling Boy.png" download>
-  <img onclick="openPhoto(event, this.src)" src="Modern Corridor Portrait with Smiling Boy.png" alt="Gallery Photo">
-</a>
+
 
 <div class="video-card" style="margin:25px 0;padding:15px;background:#102440;border-radius:14px;">
   <h3>My Personal Video</h3>
@@ -387,12 +379,29 @@ footer span{
   </a>
 </div>
 
+
+<section id="gallery">
+<h2>ফটো গ্যালারি | Photo Gallery</h2>
+
 <div class="gallery">
-<img src="Warm Autumn Portrait in a Colorful Park.png" alt="Robiul Islam portrait">
-<img src="Modern Corridor Portrait with Smiling Boy.png" alt="Gallery Photo">
+<img src="Warm Autumn Portrait in a Colorful Park.png" onclick="openPhoto(this.src)" alt="Robiul Islam portrait">
+<img src="Modern Corridor Portrait with Smiling Boy.png" onclick="openPhoto(this.src)" alt="Gallery Photo">
 </div>
-<p class="note">ভবিষ্যতে এখানে আরও ছবি যোগ করা যাবে।</p>
+
+<div id="photoViewer" onclick="this.style.display='none'" style="display:none;position:fixed;inset:0;background:#071326ee;z-index:9999;justify-content:center;align-items:center;flex-direction:column;padding:20px;">
+<img id="largePhoto" onclick="event.stopPropagation()" style="max-width:95%;max-height:75vh;object-fit:contain;border-radius:12px;">
+<a id="downloadPhoto" download style="background:#d9b56d;color:#071326;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px;">Download Photo</a>
+</div>
+
+<script>
+function openPhoto(src){
+document.getElementById('largePhoto').src=src;
+document.getElementById('downloadPhoto').href=src;
+document.getElementById('photoViewer').style.display='flex';
+}
+</script>
 </section>
+
 
 <section id="vision">
 <h2>আমার লক্ষ্য | My Vision</h2>
