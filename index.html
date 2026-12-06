@@ -359,6 +359,22 @@ footer span{
 
 
 
+
+
+
+<section id="gallery">
+<h2>ফটো গ্যালারি | Photo Gallery</h2>
+
+<div class="gallery">
+<img src="Warm Autumn Portrait in a Colorful Park.png" onclick="openPhoto(this.src)" alt="Robiul Islam portrait">
+<img src="Modern Corridor Portrait with Smiling Boy.png" onclick="openPhoto(this.src)" alt="Gallery Photo">
+</div>
+
+<div id="photoViewer" onclick="this.style.display='none'" style="display:none;position:fixed;inset:0;background:#071326ee;z-index:9999;justify-content:center;align-items:center;flex-direction:column;padding:20px;">
+<img id="largePhoto" onclick="event.stopPropagation()" style="max-width:95%;max-height:75vh;object-fit:contain;border-radius:12px;">
+<a id="downloadPhoto" download style="background:#d9b56d;color:#071326;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px;">Download Photo</a>
+</div>
+
 <div class="video-card" style="margin:25px 0;padding:15px;background:#102440;border-radius:14px;">
   <h3>My Personal Video</h3>
 
@@ -377,20 +393,6 @@ footer span{
     style="display:inline-block;background:#d9b56d;color:#071326;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px;">
     Download Video
   </a>
-</div>
-
-
-<section id="gallery">
-<h2>ফটো গ্যালারি | Photo Gallery</h2>
-
-<div class="gallery">
-<img src="Warm Autumn Portrait in a Colorful Park.png" onclick="openPhoto(this.src)" alt="Robiul Islam portrait">
-<img src="Modern Corridor Portrait with Smiling Boy.png" onclick="openPhoto(this.src)" alt="Gallery Photo">
-</div>
-
-<div id="photoViewer" onclick="this.style.display='none'" style="display:none;position:fixed;inset:0;background:#071326ee;z-index:9999;justify-content:center;align-items:center;flex-direction:column;padding:20px;">
-<img id="largePhoto" onclick="event.stopPropagation()" style="max-width:95%;max-height:75vh;object-fit:contain;border-radius:12px;">
-<a id="downloadPhoto" download style="background:#d9b56d;color:#071326;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px;">Download Photo</a>
 </div>
 
 <script>
