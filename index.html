@@ -1,36 +1,306 @@
 
 <!DOCTYPE html>
-<html lang="bn">, 
+<html lang="bn">
 <head>
-  <meta name="google-site-verification" content="Js7zVZZeZPW-Ta9mCl6aVCudXfPNuPEWUM9z74p3lJQ" />
+<meta name="google-site-verification" content="Js7zVZZeZPW-Ta9mCl6aVCudXfPNuPEWUM9z74p3lJQ">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Md. Robiul Islam. Digital Identity</title>
-<meta name="description" content="Md. Robiul Islam - Professional profile, career, skills and achievements.">
+
+<title>Md. Robiul Islam | Official Personal Website</title>
+<meta name="description" content="Md. Robiul Islam - Professional profile, career, skills and achievements at Globe Pharmaceuticals Ltd.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
 <style>
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,"Noto Sans Bengali",sans-serif;background:#f5f7fb;color:#263247;line-height:1.8}
-nav{background:#172b4d;padding:14px;text-align:center;position:sticky;top:0;z-index:5}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-.hero{background:linear-gradient(120deg,#ff8500,#ffbd59);color:white;text-align:center;padding:55px 18px}
-.hero img{width:155px;height:155px;border-radius:50%;object-fit:cover;border:5px solid white;box-shadow:0 5px 20px #0003}
-h1{font-size:32px;margin:12px 0 0}
-.hero p{margin:4px}
-.tag{display:inline-block;background:#ffffff30;padding:5px 14px;border-radius:20px;margin-top:12px}
-main{max-width:900px;margin:25px auto;padding:0 15px}
-section{background:white;padding:24px;margin:18px 0;border-radius:15px;box-shadow:0 5px 20px #14213d0d}
-h2{color:#e87900;margin-top:0}
-.skills{display:flex;flex-wrap:wrap;gap:10px}
-.skills span{background:#fff0dc;color:#8a4b00;padding:8px 13px;border-radius:20px}
-.timeline{border-left:3px solid #ff9b27;padding-left:18px}
-.timeline h3{margin-bottom:3px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.gallery img{width:100%;height:150px;object-fit:cover;border-radius:10px}
-.note{color:#657086;font-size:14px}
-footer{background:#172b4d;color:white;text-align:center;padding:25px}
-a{color:#d66c00}
+:root{
+  --navy:#0b1930;
+  --navy2:#142b4d;
+  --gold:#d9b56d;
+  --light:#f4f6fa;
+  --text:#344258;
+}
+
+*{
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:'Inter','Hind Siliguri',sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.8;
+}
+
+nav{
+  background:rgba(11,25,48,.97);
+  padding:16px 12px;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 4px 18px #0002;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin:0 11px;
+  font-size:14px;
+  font-weight:600;
+}
+
+nav a:hover{
+  color:var(--gold);
+}
+
+.hero{
+  background:linear-gradient(135deg,#0b1930,#18365d);
+  color:white;
+  text-align:center;
+  padding:75px 18px 85px;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero:after{
+  content:"";
+  position:absolute;
+  width:300px;
+  height:300px;
+  border:1px solid #d9b56d30;
+  border-radius:50%;
+  top:-160px;
+  right:-80px;
+}
+
+.hero img{
+  width:165px;
+  height:165px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid var(--gold);
+  box-shadow:0 8px 30px #0005;
+}
+
+.hero h1{
+  font-size:36px;
+  margin:16px 0 2px;
+  letter-spacing:.5px;
+}
+
+.hero p{
+  margin:3px;
+  color:#dce5f2;
+}
+
+.hero .tag{
+  display:inline-block;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  padding:7px 20px;
+  border-radius:30px;
+  margin-top:18px;
+  font-size:13px;
+}
+
+main{
+  max-width:950px;
+  margin:35px auto;
+  padding:0 16px;
+}
+
+section{
+  background:white;
+  padding:30px;
+  margin:22px 0;
+  border-radius:17px;
+  box-shadow:0 8px 30px rgba(11,25,48,.06);
+  border:1px solid #e9edf3;
+}
+
+h2{
+  color:var(--navy2);
+  margin-top:0;
+  font-size:24px;
+}
+
+h2:after{
+  content:"";
+  display:block;
+  width:55px;
+  height:3px;
+  background:var(--gold);
+  margin-top:9px;
+  border-radius:5px;
+}
+
+.timeline{
+  border-left:3px solid var(--gold);
+  padding-left:20px;
+}
+
+.timeline h3{
+  color:var(--navy2);
+  margin-bottom:3px;
+}
+
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:11px;
+}
+
+.skills span{
+  background:#edf2f8;
+  color:var(--navy2);
+  padding:9px 15px;
+  border-radius:25px;
+  font-size:14px;
+  font-weight:600;
+  border:1px solid #dce5ef;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+}
+
+.gallery img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:13px;
+  transition:.3s;
+}
+
+.gallery img:hover{
+  transform:scale(1.025);
+}
+
+.note{
+  color:#778397;
+  font-size:13px;
+}
+
+.contact-card{
+  text-align:center;
+  background:linear-gradient(135deg,#142b4d,#0b1930);
+  color:white;
+}
+
+.contact-card h2{
+  color:white;
+}
+
+.contact-card p{
+  color:#e1e8f2;
+}
+
+.contact-card h2:after{
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.contact-links{
+  margin-top:20px;
+}
+
+.contact-links p{
+  margin:12px 0;
+}
+
+.contact-links a{
+  color:var(--gold);
+  text-decoration:none;
+  overflow-wrap:anywhere;
+}
+
+.social-section{
+  text-align:center;
+  background:white;
+}
+
+.social-links{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin-top:22px;
+}
+
+.social-links a{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  text-decoration:none;
+  color:white;
+  background:var(--navy2);
+  padding:12px 17px;
+  border-radius:10px;
+  font-size:14px;
+  font-weight:600;
+  transition:.3s;
+}
+
+.social-links a:hover{
+  background:#a77d35;
+  transform:translateY(-3px);
+}
+
+.social-links i{
+  font-size:18px;
+}
+
+footer{
+  background:var(--navy);
+  color:#dce5f2;
+  text-align:center;
+  padding:28px 15px;
+  margin-top:40px;
+}
+
+footer p{
+  margin:4px;
+  font-size:14px;
+}
+
+footer span{
+  color:var(--gold);
+}
+
+@media(max-width:600px){
+  nav{
+    padding:12px 5px;
+  }
+  nav a{
+    display:inline-block;
+    margin:5px 7px;
+    font-size:12px;
+  }
+  .hero{
+    padding:55px 15px 65px;
+  }
+  .hero h1{
+    font-size:27px;
+  }
+  section{
+    padding:22px 17px;
+  }
+  h2{
+    font-size:21px;
+  }
+  .gallery img{
+    height:170px;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <nav>
@@ -51,6 +321,7 @@ a{color:#d66c00}
 </div>
 
 <main>
+
 <section id="about">
 <h2>আমার পরিচিতি | About Me</h2>
 <p>আমি মোঃ রবিউল ইসলাম। একজন দায়িত্বশীল, পরিশ্রমী ও লক্ষ্যনিষ্ঠ মানুষ। সততা, নিষ্ঠা, সময়ানুবর্তিতা এবং দায়িত্ববোধকে জীবনের প্রতিটি ক্ষেত্রে গুরুত্ব দিই। নতুন কিছু শেখা এবং নিজের দক্ষতা উন্নয়নে সবসময় আগ্রহী।</p>
@@ -89,7 +360,8 @@ a{color:#d66c00}
 <section id="gallery">
 <h2>ফটো গ্যালারি | Photo Gallery</h2>
 <div class="gallery">
-<img src="Warm Autumn Portrait in a Colorful Park.png" alt="Robiul Islam portrait"><img src="Modern Corridor Portrait with Smiling Boy.png" alt="New Gallery Photo">
+<img src="Warm Autumn Portrait in a Colorful Park.png" alt="Robiul Islam portrait">
+<img src="Modern Corridor Portrait with Smiling Boy.png" alt="Gallery Photo">
 </div>
 <p class="note">ভবিষ্যতে এখানে আরও ছবি যোগ করা যাবে।</p>
 </section>
@@ -100,106 +372,58 @@ a{color:#d66c00}
 <p>My vision is to continuously improve my professional skills and contribute positively through dedication, experience, and teamwork.</p>
 </section>
 
-<section id="contact">
-  
-  
+<section id="contact" class="contact-card">
+<h2>Get In Touch</h2>
+<p>I would love to hear from you.</p>
+<h3>Md. Robiul Islam</h3>
+<p>Depot In-Charge (DIC)</p>
+<p>Globe Pharmaceuticals Ltd.</p>
+
+<div class="contact-links">
+<p>📞 <a href="tel:01917943596">01917943596</a></p>
+<p>📞 <a href="tel:01725454090">01725454090</a></p>
+<p>✉️ <a href="mailto:irabiul941@gmail.com">irabiul941@gmail.com</a></p>
+<p>✉️ <a href="mailto:irabiul941@outlook.com">irabiul941@outlook.com</a></p>
+</div>
 </section>
 
-<section id="contact" style="padding:40px 20px; max-width:800px; margin:30px auto; background:#fff7ed; border-radius:18px; text-align:center; box-shadow:0 8px 25px rgba(0,0,0,0.08);">
-  <h2 style="color:#e87516; font-size:28px;">Get In Touch</h2>
-  <p style="color:#555;">I would love to hear from you.</p>
-  <h3>Md. Robiul Islam</h3>
-  <p>Depot In-Charge (DIC)</p>
-  <p>Globe Pharmaceuticals Ltd.</p>
-  <hr>
-  <p>📞 <a href="tel:01917943596">01917943596</a></p>
-  <p>📞 <a href="tel:01725454090">01725454090</a></p>
-  <p>✉️ <a href="mailto:irabiul941@gmail.com">irabiul941@gmail.com</a></p>
-  <p>✉️ <a href="mailto:irabiul941@outlook.com">irabiul941@outlook.com</a></p>
-</section>
+<section class="social-section">
+<h2>Let's Connect</h2>
+<p>Follow me on social media</p>
 
+<div class="social-links">
+<a href="https://www.facebook.com/md.robiul.islam.61117" target="_blank" rel="noopener noreferrer">
+<i class="fa-brands fa-facebook"></i> Facebook Profile
+</a>
+
+<a href="https://www.facebook.com/robiulislam454090" target="_blank" rel="noopener noreferrer">
+<i class="fa-brands fa-facebook"></i> Facebook Page
+</a>
+
+<a href="https://www.instagram.com/rabiulislam8000" target="_blank" rel="noopener noreferrer">
+<i class="fa-brands fa-instagram"></i> Instagram
+</a>
+
+<a href="https://youtube.com/@robiulislam-96" target="_blank" rel="noopener noreferrer">
+<i class="fa-brands fa-youtube"></i> YouTube
+</a>
+
+<a href="https://www.tiktok.com/@robiulislam3341" target="_blank" rel="noopener noreferrer">
+<i class="fa-brands fa-tiktok"></i> TikTok
+</a>
+
+<a href="https://www.threads.com/@rabiulislam8000" target="_blank" rel="noopener noreferrer">
+<i class="fa-brands fa-threads"></i> Threads
+</a>
+</div>
+</section>
 
 </main>
 
 <footer>
-<p>© 2026 Md. Robiul Islam</p>
+<p>© 2026 <span>Md. Robiul Islam</span></p>
 <p>Personal & Professional Website</p>
 </footer>
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-<section class="social-section">
-  <h2>Let's Connect</h2>
-  <p>Follow me on social media</p>
-
-  <div class="social-links">
-    <a href="https://www.facebook.com/md.robiul.islam.61117" target="_blank">
-      <i class="fa-brands fa-facebook"></i> Facebook Profile
-    </a>
-
-    <a href="https://www.facebook.com/robiulislam454090" target="_blank">
-      <i class="fa-brands fa-facebook"></i> Facebook Page
-    </a>
-
-    <a href="https://www.instagram.com/rabiulislam8000" target="_blank">
-      <i class="fa-brands fa-instagram"></i> Instagram
-    </a>
-
-    <a href="https://youtube.com/@robiulislam-96" target="_blank">
-      <i class="fa-brands fa-youtube"></i> YouTube
-    </a>
-
-    <a href="https://www.tiktok.com/@robiulislam3341" target="_blank">
-      <i class="fa-brands fa-tiktok"></i> TikTok
-    </a>
-
-    <a href="https://www.threads.com/@rabiulislam8000" target="_blank">
-      <i class="fa-brands fa-threads"></i> Threads
-    </a>
-  </div>
-</section>
-
-<style>
-.social-section {
-  text-align: center;
-  padding: 35px 15px;
-  border-radius: 18px;
-  background: linear-gradient(135deg, #f5f7ff, #e8f0ff);
-}
-
-.social-section h2 {
-  color: #173b70;
-  font-size: 28px;
-}
-
-.social-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-}
-
-.social-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  text-decoration: none;
-  color: white;
-  background: #1769aa;
-  padding: 13px 19px;
-  border-radius: 25px;
-  font-weight: bold;
-}
-
-.social-links a i {
-  font-size: 20px;
-}
-
-.social-links a:hover {
-  transform: translateY(-3px);
-  opacity: 0.85;
-}
-</style>
 
 </body>
 </html>
