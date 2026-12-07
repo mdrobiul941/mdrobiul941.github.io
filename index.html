@@ -523,6 +523,7 @@ footer strong {
     <figure>
       
 
+
 <div class="photo-container">
   <img
     src="Modern Corridor Portrait with Smiling Boy.png"
@@ -550,8 +551,16 @@ footer strong {
 <figcaption>স্মরণীয় মুহূর্ত | Memorable Moment</figcaption>
 
 <style>
+.photo-container {
+  width: 100%;
+  text-align: center;
+}
 .photo-container img {
   width: 100%;
+  max-width: 250px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
   cursor: pointer;
 }
 .photo-controls {
@@ -584,6 +593,7 @@ footer strong {
   max-width: 90%;
   max-height: 80vh;
   object-fit: contain;
+  transition: transform .2s;
 }
 .close-photo {
   position: absolute;
@@ -622,6 +632,7 @@ function closePhoto() {
   document.getElementById("photoViewer").style.display = "none";
 }
 </script>
+
 
 
 
