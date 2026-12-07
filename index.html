@@ -522,17 +522,24 @@ footer strong {
 
     <figure>
       
-<div class="photo-gallery">
+
+<div class="photo-container">
   <img
     src="Modern Corridor Portrait with Smiling Boy.png"
     alt="Personal Family Photo"
     onclick="openPhoto(this.src)"
   >
-  <a href="Modern Corridor Portrait with Smiling Boy.png"
-     download="Family-Photo.png"
-     class="download-btn">
-    ⬇ Download Photo
-  </a>
+
+  <div class="photo-controls">
+    <button onclick="zoomPhoto(1.2)">＋ বড়</button>
+    <button onclick="zoomPhoto(0.8)">－ ছোট</button>
+    <button onclick="resetPhotoZoom()">রিসেট</button>
+
+    <a href="Modern Corridor Portrait with Smiling Boy.png"
+       download="Family-Photo.png">
+      ⬇ ছবি ডাউনলোড
+    </a>
+  </div>
 </div>
 
 <div id="photoViewer" onclick="closePhoto()">
@@ -540,11 +547,82 @@ footer strong {
   <img id="largePhoto" src="" alt="Large Photo">
 </div>
 
-      <figcaption>স্মরণীয় মুহূর্ত | Memorable Moment</figcaption>
-    </figure>
+<figcaption>স্মরণীয় মুহূর্ত | Memorable Moment</figcaption>
 
-  </div>
-</section>
+<style>
+.photo-container img {
+  width: 100%;
+  cursor: pointer;
+}
+.photo-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+.photo-controls button,
+.photo-controls a {
+  padding: 9px 14px;
+  background: #168b48;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  text-decoration: none;
+  cursor: pointer;
+}
+#photoViewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,.95);
+  align-items: center;
+  justify-content: center;
+}
+#largePhoto {
+  max-width: 90%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+.close-photo {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+}
+</style>
+
+<script>
+let photoZoom = 1;
+
+function openPhoto(src) {
+  const viewer = document.getElementById("photoViewer");
+  const photo = document.getElementById("largePhoto");
+  photo.src = src;
+  photoZoom = 1;
+  photo.style.transform = "scale(1)";
+  viewer.style.display = "flex";
+}
+
+function zoomPhoto(amount) {
+  photoZoom = Math.min(3, Math.max(0.5, photoZoom * amount));
+  document.getElementById("largePhoto").style.transform =
+    "scale(" + photoZoom + ")";
+}
+
+function resetPhotoZoom() {
+  photoZoom = 1;
+  document.getElementById("largePhoto").style.transform = "scale(1)";
+}
+
+function closePhoto() {
+  document.getElementById("photoViewer").style.display = "none";
+}
+</script>
+
 
 
 <section id="video">
