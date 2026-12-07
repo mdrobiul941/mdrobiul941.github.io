@@ -476,10 +476,25 @@ document.getElementById('photoViewer').style.display='flex';
 
 
 
-<button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+
+<button id="scrollButton"
+onclick="window.scrollTo({top:0,behavior:'smooth'})"
 style="position:fixed;bottom:25px;right:20px;background:#d9b56d;color:#071326;border:none;border-radius:50%;width:60px;height:60px;font-size:32px;font-weight:bold;cursor:pointer;z-index:9999;box-shadow:0 4px 12px #0005;">
 ↑
 </button>
+
+<script>
+let lastScroll = 0;
+
+window.addEventListener('scroll', function(){
+  let currentScroll = window.scrollY;
+  let btn = document.getElementById('scrollButton');
+
+  btn.innerHTML = currentScroll > lastScroll ? '↓' : '↑';
+  lastScroll = currentScroll;
+});
+</script>
+
 
 
 </body>
