@@ -555,30 +555,24 @@ footer strong {
   width: 100%;
   text-align: center;
 }
-.photo-container img {
+
+.photo-container {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  text-align: center;
+  vertical-align: top;
+}
+
+.photo-container > img {
   width: 100%;
-  max-width: 250px;
-  height: 200px;
-  object-fit: cover;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
   border-radius: 10px;
   cursor: pointer;
 }
-.photo-controls {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
-  margin: 12px 0;
-}
-.photo-controls button,
-.photo-controls a {
-  padding: 9px 14px;
-  background: #168b48;
-  color: white;
-  border: none;
-  border-radius: 7px;
-  text-decoration: none;
-  cursor: pointer;
+
 }
 #photoViewer {
   display: none;
