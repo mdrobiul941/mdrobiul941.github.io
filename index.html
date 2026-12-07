@@ -521,8 +521,25 @@ footer strong {
     </figure>
 
     <figure>
-      <img src="Modern Corridor Portrait with Smiling Boy.png"
-           alt="Personal Family Photo">
+      
+<div class="photo-gallery">
+  <img
+    src="Modern Corridor Portrait with Smiling Boy.png"
+    alt="Personal Family Photo"
+    onclick="openPhoto(this.src)"
+  >
+  <a href="Modern Corridor Portrait with Smiling Boy.png"
+     download="Family-Photo.png"
+     class="download-btn">
+    ⬇ Download Photo
+  </a>
+</div>
+
+<div id="photoViewer" onclick="closePhoto()">
+  <span class="close-photo">&times;</span>
+  <img id="largePhoto" src="" alt="Large Photo">
+</div>
+
       <figcaption>স্মরণীয় মুহূর্ত | Memorable Moment</figcaption>
     </figure>
 
