@@ -1,24 +1,21 @@
 
-
- 
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Md. Robiul Islam | Official Website</title>
-<meta name="description" content="Official website of Md. Robiul Islam, professional at Globe Pharmaceuticals Ltd.">
+<title>Md. Robiul Islam | মোঃ রবিউল ইসলাম - Official Website</title>
+
+<meta name="description" content="Md. Robiul Islam (মোঃ রবিউল ইসলাম) এর ব্যক্তিগত ও পেশাগত পরিচিতি। Globe Pharmaceuticals Ltd.">
 <meta name="author" content="Md. Robiul Islam">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://mdrobiul941.github.io/">
 
-<!-- Google verification: insert your original verification code here -->
-<!-- <meta name="google-site-verification" content="YOUR_ORIGINAL_CODE"> -->
+<!-- Google verification: এখানে আপনার আগের আসল verification meta line রাখবেন -->
 
 <meta property="og:title" content="Md. Robiul Islam | Official Website">
-<meta property="og:description" content="Professional Profile and Personal Website">
+<meta property="og:description" content="মোঃ রবিউল ইসলামের ব্যক্তিগত ও পেশাগত পরিচিতি">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mdrobiul941.github.io/">
 <meta property="og:image" content="https://mdrobiul941.github.io/Warm%20Autumn%20Portrait%20in%20a%20Colorful%20Park.png">
@@ -30,12 +27,12 @@
 <style>
 :root {
   --bg: #101820;
-  --panel: #19252d;
-  --panel2: #202f38;
-  --gold: #e6bd65;
-  --green: #21b58b;
+  --panel: #19272f;
+  --panel2: #22363c;
+  --gold: #e8c16e;
+  --green: #24b58c;
   --white: #f5f7f7;
-  --muted: #b4c0c5;
+  --muted: #bdc9cc;
 }
 
 * {
@@ -49,30 +46,30 @@ body {
   font-family: 'Inter', 'Noto Sans Bengali', sans-serif;
   background: var(--bg);
   color: var(--white);
-  line-height: 1.7;
+  line-height: 1.85;
 }
 
 a {
-  color: inherit;
   text-decoration: none;
+  color: inherit;
 }
 
 nav {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(16,24,32,.96);
-  border-bottom: 1px solid rgba(230,189,101,.2);
-  padding: 14px 5%;
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 18px;
+  gap: 17px;
+  padding: 14px 10px;
+  background: rgba(16,24,32,.97);
+  border-bottom: 1px solid rgba(232,193,110,.25);
 }
 
 nav a {
-  font-size: 13px;
   color: var(--muted);
+  font-size: 13px;
   font-weight: 600;
 }
 
@@ -82,25 +79,30 @@ nav a:hover {
 
 .hero {
   text-align: center;
-  padding: 65px 20px 75px;
-  background:
-    radial-gradient(ellipse at top, #25463e 0%, #172b32 42%, #101820 78%);
+  padding: 65px 18px 75px;
+  background: radial-gradient(ellipse at top, #285247 0%, #1b3439 48%, #101820 90%);
 }
 
 .hero img {
-  width: 165px;
-  height: 165px;
+  width: 170px;
+  height: 170px;
   object-fit: cover;
   border-radius: 50%;
   border: 4px solid var(--gold);
-  box-shadow: 0 0 35px rgba(230,189,101,.22);
-  margin-bottom: 20px;
+  box-shadow: 0 0 35px rgba(232,193,110,.28);
+  margin-bottom: 18px;
 }
 
 .hero h1 {
   font-size: clamp(28px, 6vw, 45px);
   color: var(--gold);
   font-weight: 800;
+}
+
+.hero .bn-name {
+  font-size: 22px;
+  font-weight: 600;
+  color: white;
 }
 
 .hero p {
@@ -111,10 +113,10 @@ nav a:hover {
 .tag {
   display: inline-block;
   margin-top: 18px;
-  padding: 8px 18px;
-  border: 1px solid rgba(230,189,101,.5);
-  color: var(--gold);
+  padding: 8px 20px;
+  border: 1px solid rgba(232,193,110,.6);
   border-radius: 30px;
+  color: var(--gold);
   font-size: 13px;
 }
 
@@ -124,7 +126,7 @@ nav a:hover {
 }
 
 section {
-  padding: 55px 0;
+  padding: 48px 0;
 }
 
 .section-title {
@@ -134,14 +136,21 @@ section {
   margin-bottom: 28px;
 }
 
+.section-title span {
+  display: block;
+  color: var(--green);
+  font-size: 16px;
+  font-weight: 500;
+}
+
 .section-title:after {
   content: "";
   display: block;
-  width: 55px;
+  width: 60px;
   height: 3px;
+  border-radius: 5px;
   background: var(--green);
   margin: 10px auto 0;
-  border-radius: 5px;
 }
 
 .card {
@@ -150,7 +159,7 @@ section {
   border-radius: 18px;
   padding: 25px;
   margin-bottom: 18px;
-  box-shadow: 0 12px 30px rgba(0,0,0,.12);
+  box-shadow: 0 12px 30px rgba(0,0,0,.14);
 }
 
 .card h3 {
@@ -160,6 +169,12 @@ section {
 
 .card p {
   color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.english {
+  color: #d1dadd;
+  font-size: 14px;
 }
 
 .grid {
@@ -170,21 +185,20 @@ section {
 
 .info {
   background: var(--panel2);
-  padding: 20px;
+  padding: 22px;
   border-radius: 15px;
   border-left: 3px solid var(--green);
 }
 
 .info i {
+  font-size: 25px;
   color: var(--gold);
-  font-size: 23px;
   margin-bottom: 10px;
 }
 
 .info h3 {
   color: var(--white);
-  font-size: 16px;
-  margin-bottom: 5px;
+  font-size: 17px;
 }
 
 .info p {
@@ -198,25 +212,59 @@ section {
   gap: 18px;
 }
 
+.gallery figure {
+  background: var(--panel);
+  padding: 10px;
+  border-radius: 16px;
+  border: 1px solid rgba(232,193,110,.2);
+}
+
 .gallery img {
   width: 100%;
   height: 290px;
   object-fit: cover;
-  border-radius: 15px;
-  border: 1px solid rgba(230,189,101,.3);
-  transition: .3s;
+  border-radius: 11px;
+  display: block;
 }
 
-.gallery img:hover {
-  transform: translateY(-5px);
+.gallery figcaption {
+  text-align: center;
+  padding: 9px 5px;
+  color: var(--gold);
+  font-size: 13px;
 }
 
 .video-frame {
   width: 100%;
   aspect-ratio: 16 / 9;
   border: 0;
-  border-radius: 15px;
-  margin-top: 20px;
+  border-radius: 14px;
+  margin-top: 15px;
+}
+
+.video-link {
+  display: inline-block;
+  background: var(--gold);
+  color: #101820;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+.contact-item {
+  margin: 13px 0;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.contact-item i {
+  color: var(--gold);
+  width: 28px;
+}
+
+.contact-item a:hover {
+  color: var(--green);
 }
 
 .socials {
@@ -228,14 +276,14 @@ section {
 }
 
 .socials a {
-  width: 46px;
-  height: 46px;
+  width: 47px;
+  height: 47px;
   display: grid;
   place-items: center;
-  background: var(--panel2);
-  border: 1px solid rgba(230,189,101,.25);
   border-radius: 50%;
+  background: var(--panel2);
   color: var(--gold);
+  border: 1px solid rgba(232,193,110,.3);
   font-size: 19px;
   transition: .3s;
 }
@@ -246,28 +294,26 @@ section {
   transform: translateY(-4px);
 }
 
-.contact-item {
-  margin: 12px 0;
-  color: var(--muted);
-  overflow-wrap: anywhere;
+.profile-card {
+  text-align: center;
 }
 
-.contact-item i {
-  color: var(--gold);
-  width: 25px;
-}
-
-.contact-item a:hover {
-  color: var(--green);
+.profile-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--gold);
+  margin-bottom: 12px;
 }
 
 footer {
+  background: #0b1117;
   text-align: center;
   padding: 28px 15px;
-  background: #0b1117;
   color: var(--muted);
   font-size: 13px;
-  border-top: 1px solid rgba(230,189,101,.2);
+  border-top: 1px solid rgba(232,193,110,.2);
 }
 
 footer strong {
@@ -278,21 +324,34 @@ footer strong {
   position: fixed;
   bottom: 20px;
   right: 18px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
   background: var(--gold);
   color: #101820;
-  border: 0;
-  border-radius: 50%;
-  width: 44px;
-  height: 44px;
-  font-size: 18px;
+  font-size: 19px;
   cursor: pointer;
+  z-index: 999;
 }
 
 @media(max-width:600px) {
-  nav { gap: 12px; }
-  nav a { font-size: 12px; }
-  section { padding: 40px 0; }
-  .hero { padding-top: 45px; }
+  nav {
+    gap: 11px;
+    padding: 12px 7px;
+  }
+  nav a {
+    font-size: 11px;
+  }
+  .hero {
+    padding-top: 45px;
+  }
+  section {
+    padding: 38px 0;
+  }
+  .card {
+    padding: 19px;
+  }
 }
 </style>
 </head>
@@ -300,202 +359,355 @@ footer strong {
 <body>
 
 <nav>
-  <a href="#about">About</a>
-  <a href="#career">Career</a>
-  <a href="#skills">Skills</a>
-  <a href="#gallery">Gallery</a>
-  <a href="#video">Video</a>
-  <a href="#contact">Contact</a>
+  <a href="#about">পরিচিতি</a>
+  <a href="#career">কর্মজীবন</a>
+  <a href="#skills">দক্ষতা</a>
+  <a href="#achievements">অর্জন</a>
+  <a href="#gallery">গ্যালারি</a>
+  <a href="#video">ভিডিও</a>
+  <a href="#contact">যোগাযোগ</a>
 </nav>
 
 <header class="hero">
+
   <img src="Warm Autumn Portrait in a Colorful Park.png"
-       alt="Md. Robiul Islam Official Profile Photo">
+       alt="Md. Robiul Islam Profile Photo">
 
   <h1>Md. Robiul Islam</h1>
-  <p>মোঃ রবিউল ইসলাম</p>
+  <p class="bn-name">মোঃ রবিউল ইসলাম</p>
+
   <p>Depot In-Charge (DIC)</p>
   <p>Globe Pharmaceuticals Ltd.</p>
-  <div class="tag">Professional Profile &amp; Personal Website</div>
+
+  <div class="tag">
+    Professional Profile &amp; Personal Website
+  </div>
+
 </header>
 
 <main class="container">
 
 <section id="about">
-  <h2 class="section-title">About Me</h2>
+  <h2 class="section-title">
+    আমার পরিচিতি
+    <span>About Me</span>
+  </h2>
+
   <div class="card">
-    <h3>Welcome to My Official Website</h3>
+    <h3>স্বাগতম আমার ব্যক্তিগত ওয়েবসাইটে</h3>
+
     <p>
-      I am Md. Robiul Islam, a dedicated professional working at
-      Globe Pharmaceuticals Ltd. I believe in sincerity, honesty,
-      responsibility and continuous learning. This website is my
-      personal digital identity where you can learn about my
-      professional journey, interests and activities.
+      আমি মোঃ রবিউল ইসলাম। একজন দায়িত্বশীল, পরিশ্রমী ও
+      লক্ষ্যনিষ্ঠ মানুষ। সততা, নিষ্ঠা, সময়ানুবর্তিতা এবং
+      দায়িত্ববোধকে জীবনের প্রতিটি ক্ষেত্রে গুরুত্ব দিই।
+      নতুন কিছু শেখা এবং নিজের দক্ষতা উন্নয়নে সবসময় আগ্রহী।
+    </p>
+
+    <p class="english">
+      I am Md. Robiul Islam, a dedicated, hardworking and
+      responsible professional. I believe in honesty, integrity,
+      discipline and continuous learning.
     </p>
   </div>
 </section>
 
 <section id="career">
-  <h2 class="section-title">Professional Career</h2>
+  <h2 class="section-title">
+    আমার কর্মজীবন
+    <span>Career Journey</span>
+  </h2>
+
   <div class="card">
-    <h3><i class="fa-solid fa-briefcase"></i> Globe Pharmaceuticals Ltd.</h3>
-    <p><strong>Position:</strong> Depot In-Charge (DIC)</p>
-    <p><strong>Workplace:</strong> Faridpur Depot</p>
+    <h3>Depot In-Charge (DIC)</h3>
+    <p><strong>Globe Pharmaceuticals Ltd.</strong></p>
+
     <p>
-      Committed to professional responsibility, effective
-      coordination, operational support and dedicated service.
+      ডিপো পরিচালনা, পণ্য ব্যবস্থাপনা, স্টক নিয়ন্ত্রণ,
+      ডিস্ট্রিবিউশন কার্যক্রম এবং টিম সমন্বয়ের দায়িত্ব পালন করছি।
+    </p>
+
+    <p class="english">
+      Professional experience in pharmaceutical depot operations,
+      inventory management, stock control and distribution activities.
     </p>
   </div>
 </section>
 
 <section id="skills">
-  <h2 class="section-title">Skills &amp; Strengths</h2>
+  <h2 class="section-title">
+    পেশাগত দক্ষতা
+    <span>Professional Skills</span>
+  </h2>
+
   <div class="grid">
+
+    <div class="info">
+      <i class="fa-solid fa-warehouse"></i>
+      <h3>ডিপো ব্যবস্থাপনা</h3>
+      <p>Depot Management</p>
+    </div>
+
+    <div class="info">
+      <i class="fa-solid fa-boxes-stacked"></i>
+      <h3>ইনভেন্টরি ব্যবস্থাপনা</h3>
+      <p>Inventory Management</p>
+    </div>
+
+    <div class="info">
+      <i class="fa-solid fa-chart-line"></i>
+      <h3>স্টক নিয়ন্ত্রণ</h3>
+      <p>Stock Control</p>
+    </div>
+
+    <div class="info">
+      <i class="fa-solid fa-truck-fast"></i>
+      <h3>ডিস্ট্রিবিউশন কার্যক্রম</h3>
+      <p>Distribution Operations</p>
+    </div>
+
     <div class="info">
       <i class="fa-solid fa-people-group"></i>
-      <h3>Team Coordination</h3>
-      <p>Working together with responsibility and cooperation.</p>
+      <h3>টিম সমন্বয়</h3>
+      <p>Team Coordination</p>
     </div>
+
     <div class="info">
-      <i class="fa-solid fa-laptop"></i>
-      <h3>Computer Skills</h3>
-      <p>Everyday computer and office-related work.</p>
+      <i class="fa-solid fa-user-tie"></i>
+      <h3>নেতৃত্ব ও প্রশাসনিক কাজ</h3>
+      <p>Leadership &amp; Administrative Activities</p>
     </div>
-    <div class="info">
-      <i class="fa-solid fa-handshake"></i>
-      <h3>Professionalism</h3>
-      <p>Honesty, sincerity and dedication to work.</p>
-    </div>
+
   </div>
 </section>
 
-<section id="gallery">
-  <h2 class="section-title">Photo Gallery</h2>
-  <div class="gallery">
-    <img src="Warm Autumn Portrait in a Colorful Park.png"
-         alt="Md. Robiul Islam portrait">
-    <img src="Modern Corridor Portrait with Smiling Boy.png"
-         alt="Personal photo gallery">
-  </div>
-</section>
+<section id="achievements">
+  <h2 class="section-title">
+    অর্জন ও অবদান
+    <span>Achievements &amp; Contributions</span>
+  </h2>
 
-<section id="video">
-  <h2 class="section-title">My Video</h2>
   <div class="card">
-    <p>Watch my featured video.</p>
-    <iframe
-      class="video-frame"
-      src="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/preview"
-      allow="autoplay"
-      allowfullscreen>
-    </iframe>
-    <p style="margin-top:15px">
-      <a href="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/view"
-         target="_blank" rel="noopener">
-        <i class="fa-solid fa-download"></i> View Video
-      </a>
+    <p>
+      দায়িত্বশীলতার সঙ্গে ডিপো পরিচালনা, পণ্য ও স্টক ব্যবস্থাপনা,
+      ডিস্ট্রিবিউশন কার্যক্রম এবং টিম সমন্বয়ে ইতিবাচক অবদান
+      রাখার লক্ষ্যে কাজ করছি।
+    </p>
+
+    <p class="english">
+      Working to contribute positively through responsible depot
+      operations, product and stock management, distribution
+      activities and team coordination.
+    </p>
+
+    <p>
+      ভবিষ্যতে এখানে নির্দিষ্ট পুরস্কার, স্বীকৃতি ও উল্লেখযোগ্য
+      অর্জন যুক্ত করা যাবে।
     </p>
   </div>
 </section>
 
+<section id="gallery">
+  <h2 class="section-title">
+    ফটো গ্যালারি
+    <span>Photo Gallery</span>
+  </h2>
+
+  <div class="gallery">
+
+    <figure>
+      <img src="Warm Autumn Portrait in a Colorful Park.png"
+           alt="Md. Robiul Islam Portrait">
+      <figcaption>আমার ছবি | My Profile Photo</figcaption>
+    </figure>
+
+    <figure>
+      <img src="Modern Corridor Portrait with Smiling Boy.png"
+           alt="Personal Family Photo">
+      <figcaption>স্মরণীয় মুহূর্ত | Memorable Moment</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<section id="video">
+  <h2 class="section-title">
+    আমার ব্যক্তিগত ভিডিও
+    <span>My Personal Video</span>
+  </h2>
+
+  <div class="card">
+    <h3>ভিডিও গ্যালারি | Video Gallery</h3>
+
+    <p>আমার ভিডিও দেখতে নিচে ক্লিক করুন।</p>
+
+    <iframe
+      class="video-frame"
+      src="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/preview"
+      allow="autoplay; fullscreen"
+      allowfullscreen>
+    </iframe>
+
+    <a class="video-link"
+       href="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/view"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fa-solid fa-play"></i>
+      ভিডিও দেখুন | Watch Video
+    </a>
+  </div>
+</section>
+
 <section id="vision">
-  <h2 class="section-title">My Vision</h2>
+  <h2 class="section-title">
+    আমার লক্ষ্য
+    <span>My Vision</span>
+  </h2>
+
   <div class="card">
     <p>
-      My vision is to keep learning, improve my skills and build
-      a meaningful professional and personal life through
-      honesty, hard work and positive thinking.
+      সততা ও নিষ্ঠার সঙ্গে দায়িত্ব পালন করা, নিজের অভিজ্ঞতা
+      ও দক্ষতাকে কাজে লাগিয়ে পেশাগত জীবনে এগিয়ে যাওয়া
+      এবং প্রতিষ্ঠানের উন্নয়নে ইতিবাচক অবদান রাখা।
+    </p>
+
+    <p class="english">
+      My vision is to continuously improve my professional skills
+      and contribute positively through dedication, experience
+      and teamwork.
     </p>
   </div>
 </section>
 
 <section id="contact">
-  <h2 class="section-title">Contact Me</h2>
+  <h2 class="section-title">
+    যোগাযোগ করুন
+    <span>Get In Touch</span>
+  </h2>
+
   <div class="card">
+
+    <h3>Md. Robiul Islam</h3>
+    <p>মোঃ রবিউল ইসলাম</p>
+    <p>Depot In-Charge (DIC)</p>
+    <p>Globe Pharmaceuticals Ltd.</p>
+
     <div class="contact-item">
       <i class="fa-solid fa-phone"></i>
       <a href="tel:01917943596">01917943596</a>
     </div>
+
     <div class="contact-item">
       <i class="fa-solid fa-phone"></i>
       <a href="tel:01725454090">01725454090</a>
     </div>
+
     <div class="contact-item">
       <i class="fa-solid fa-envelope"></i>
-      <a href="mailto:irabiul941@gmail.com">irabiul941@gmail.com</a>
+      <a href="mailto:irabiul941@gmail.com">
+        irabiul941@gmail.com
+      </a>
     </div>
+
     <div class="contact-item">
       <i class="fa-solid fa-envelope"></i>
-      <a href="mailto:irabiul941@outlook.com">irabiul941@outlook.com</a>
+      <a href="mailto:irabiul941@outlook.com">
+        irabiul941@outlook.com
+      </a>
     </div>
+
+    <p style="margin-top:15px">
+      আপনার সঙ্গে যোগাযোগ করতে পেরে আনন্দিত হব।
+    </p>
+
+    <p class="english">
+      I would love to hear from you.
+    </p>
+
   </div>
 
   <h3 style="text-align:center;color:var(--gold);margin-top:25px">
-    Connect With Me
+    সোশ্যাল মিডিয়ায় যুক্ত থাকুন
+    <br>
+    <span style="font-size:14px;color:var(--green)">
+      Connect With Me
+    </span>
   </h3>
 
   <div class="socials">
-    <a href="https://www.facebook.com/md.robiul.islam.61117" target="_blank" rel="noopener" aria-label="Facebook">
+
+    <a href="https://www.facebook.com/md.robiul.islam.61117"
+       target="_blank" rel="noopener" aria-label="Facebook">
       <i class="fa-brands fa-facebook-f"></i>
     </a>
-    <a href="https://www.instagram.com/rabiulislam8000" target="_blank" rel="noopener" aria-label="Instagram">
+
+    <a href="https://www.instagram.com/rabiulislam8000"
+       target="_blank" rel="noopener" aria-label="Instagram">
       <i class="fa-brands fa-instagram"></i>
     </a>
-    <a href="https://youtube.com/@robiulislam-96" target="_blank" rel="noopener" aria-label="YouTube">
+
+    <a href="https://youtube.com/@robiulislam-96"
+       target="_blank" rel="noopener" aria-label="YouTube">
       <i class="fa-brands fa-youtube"></i>
     </a>
-    <a href="https://www.tiktok.com/@robiulislam3341" target="_blank" rel="noopener" aria-label="TikTok">
+
+    <a href="https://www.tiktok.com/@robiulislam3341"
+       target="_blank" rel="noopener" aria-label="TikTok">
       <i class="fa-brands fa-tiktok"></i>
     </a>
-    <a href="https://www.threads.com/@rabiulislam8000" target="_blank" rel="noopener" aria-label="Threads">
+
+    <a href="https://www.threads.com/@rabiulislam8000"
+       target="_blank" rel="noopener" aria-label="Threads">
       <i class="fa-brands fa-threads"></i>
     </a>
+
   </div>
 </section>
 
 <section id="digital-profile">
-  <h2 class="section-title">Digital Identity</h2>
-  <div class="card" style="text-align:center">
+  <h2 class="section-title">
+    আমার ডিজিটাল পরিচিতি
+    <span>Digital Identity</span>
+  </h2>
+
+  <div class="card profile-card">
+
     <img src="Warm Autumn Portrait in a Colorful Park.png"
-         alt="Md. Robiul Islam"
-         style="width:115px;height:115px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);margin-bottom:12px">
+         alt="Md. Robiul Islam">
+
     <h3>Md. Robiul Islam</h3>
-    <p>Official Personal Website</p>
+    <p>মোঃ রবিউল ইসলাম</p>
+    <p>Depot In-Charge (DIC)</p>
     <p>Globe Pharmaceuticals Ltd.</p>
-    <p style="margin-top:12px">
-      Thank you for visiting my website.
+
+    <p style="margin-top:15px">
+      আমার ওয়েবসাইটে আসার জন্য আপনাকে আন্তরিক ধন্যবাদ।
     </p>
+
+    <p class="english">
+      Thank you for visiting my personal website.
+    </p>
+
   </div>
 </section>
 
 </main>
 
 <footer>
-  <p>© <span id="year"></span> <strong>Md. Robiul Islam</strong>. All Rights Reserved.</p>
-  <p>Made with dedication and care.</p>
+  <p>© <span id="year"></span> <strong>Md. Robiul Islam</strong></p>
+  <p>ব্যক্তিগত ও পেশাগত ওয়েবসাইট | Personal &amp; Professional Website</p>
+  <p>সর্বস্বত্ব সংরক্ষিত | All Rights Reserved</p>
 </footer>
 
-<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+<button id="topBtn"
+  onclick="window.scrollTo({top:0,behavior:'smooth'})"
+  aria-label="Back to top">
   <i class="fa-solid fa-arrow-up"></i>
 </button>
 
 <script>
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 </script>
 
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
