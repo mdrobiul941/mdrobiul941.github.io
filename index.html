@@ -546,6 +546,7 @@ footer strong {
   </div>
 </section>
 
+
 <section id="video">
   <h2 class="section-title">
     আমার ব্যক্তিগত ভিডিও
@@ -554,25 +555,81 @@ footer strong {
 
   <div class="card">
     <h3>ভিডিও গ্যালারি | Video Gallery</h3>
-
     <p>আমার ভিডিও দেখতে নিচে ক্লিক করুন।</p>
 
-    <iframe
-      class="video-frame"
-      src="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/preview"
-      allow="autoplay; fullscreen"
-      allowfullscreen>
-    </iframe>
+    <div class="video-zoom-area">
+      <iframe
+        id="myVideo"
+        class="video-frame"
+        src="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/preview"
+        allow="autoplay; fullscreen"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="video-controls">
+      <button onclick="changeVideoSize(1.1)">＋ বড়</button>
+      <button onclick="changeVideoSize(0.9)">－ ছোট</button>
+      <button onclick="resetVideoSize()">রিসেট</button>
+      <button onclick="document.getElementById('myVideo').requestFullscreen()">⛶ ফুল স্ক্রিন</button>
+    </div>
 
     <a class="video-link"
-       href="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/view"
+       href="https://drive.google.com/uc?export=download&id=1F8oWNmzfT865400ir_CZ-IY0hdDliwmy"
        target="_blank"
        rel="noopener noreferrer">
-      <i class="fa-solid fa-play"></i>
-      ভিডিও দেখুন | Watch Video
+      <i class="fa-solid fa-download"></i>
+      ভিডিও ডাউনলোড করুন | Download Video
     </a>
   </div>
 </section>
+
+<style>
+.video-zoom-area {
+  width: 100%;
+  overflow: auto;
+  text-align: center;
+}
+.video-frame {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  transform-origin: center;
+  transition: transform 0.2s;
+}
+.video-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 15px 0;
+}
+.video-controls button {
+  padding: 9px 14px;
+  border: none;
+  border-radius: 7px;
+  background: #168b48;
+  color: white;
+  cursor: pointer;
+}
+</style>
+
+<script>
+let videoSize = 1;
+
+function changeVideoSize(amount) {
+  videoSize = Math.min(1.8, Math.max(0.6, videoSize * amount));
+  document.getElementById("myVideo").style.transform =
+    "scale(" + videoSize + ")";
+}
+
+function resetVideoSize() {
+  videoSize = 1;
+  document.getElementById("myVideo").style.transform = "scale(1)";
+}
+</script>
+
+
 
 <section id="vision">
   <h2 class="section-title">
