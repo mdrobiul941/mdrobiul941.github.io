@@ -314,117 +314,112 @@ alt="Md. Robiul Islam">
 </div>
 </section>
 
-<section id="gallery">
-<div class="container">
-<h2 class="section-title">আমার <span>ফটো গ্যালারি</span></h2>
-<p class="section-subtitle">ছবিতে ক্লিক করে বড় করে দেখুন এবং ডাউনলোড করুন</p>
-
-<!-- Supabase photo upload and login -->
-<div class="upload-panel">
-<h3><i class="fa-solid fa-cloud-arrow-up"></i> ছবি আপলোড ও পোস্ট</h3>
-<p class="upload-note">শুধু আপনার অনুমোদিত ইমেইল দিয়ে লগইন করে নতুন ছবি পোস্ট করতে পারবেন।</p>
-
-<div id="loginArea">
-<form class="upload-form" id="loginForm">
-<input type="email" id="loginEmail" value="irabiul941@gmail.com" readonly>
-<button class="btn" type="submit" id="sendLinkButton">
-<i class="fa-solid fa-envelope"></i> আমার ইমেইলে লগইন লিংক পাঠান
-</button>
-</form>
-</div>
-
-<div id="uploadArea">
-<form class="upload-form" id="uploadForm">
-<input type="file" id="photoFile" accept="image/*" required>
-<input type="text" id="photoCaption" maxlength="100" placeholder="ছবির ক্যাপশন লিখুন (ঐচ্ছিক)">
-<button class="btn" type="submit" id="uploadButton">
-<i class="fa-solid fa-cloud-arrow-up"></i> ছবি আপলোড ও পোস্ট করুন
-</button>
-</form>
-<button class="btn secondary" id="logoutButton" type="button">লগআউট</button>
-</div>
-<p id="uploadStatus" class="upload-status" aria-live="polite"></p>
-</div>
-
-<div class="gallery-grid" id="galleryGrid">
-<div class="gallery-item">
-<img src="Warm%20Autumn%20Portrait%20in%20a%20Colorful%20Park.png"
-alt="Md. Robiul Islam Photo" class="gallery-photo" loading="lazy">
-<div class="gallery-caption">My Portrait</div>
-</div>
-
+**
   
 
-<div class="gallery-item">
-<img src="Modern%20Corridor%20Portrait%20with%20Smiling%20Boy.png"
-alt="Personal Gallery Photo" class="gallery-photo" loading="lazy">
-<div class="gallery-caption">Personal Memories</div>
-</div>
-</div>
-</div>
+<!-- PHOTO GALLERY -->
+<section id="gallery">
+  <div class="container">
+
+    <h2 class="section-title">আমার <span>ফটো গ্যালারি</span></h2>
+    <p class="section-subtitle">
+      My Personal Photo Collection
+      <br>ছবিতে ক্লিক করে বড় করে দেখুন ও ডাউনলোড করুন
+    </p>
+
+    <div class="gallery-grid" id="galleryGrid">
+
+      <!-- PHOTO 1 -->
+      <div class="gallery-item">
+        <img src="Warm%20Autumn%20Portrait%20in%20a%20Colorful%20Park.png"
+             alt="My Portrait"
+             class="gallery-photo"
+             loading="lazy">
+        <div class="gallery-caption">My Portrait</div>
+      </div>
+
+      <!-- PHOTO 2 -->
+      <div class="gallery-item">
+        <img src="Modern%20Corridor%20Portrait%20with%20Smiling%20Boy.png"
+             alt="Personal Memories"
+             class="gallery-photo"
+             loading="lazy">
+        <div class="gallery-caption">Personal Memories</div>
+      </div>
+
+      <!-- PHOTO 3 -->
+      <div class="gallery-item">
+        <img src="Schoolboy%20Portrait%20in%20Nature.png"
+             alt="Schoolboy Portrait in Nature"
+             class="gallery-photo"
+             loading="lazy">
+        <div class="gallery-caption">
+          Schoolboy Portrait in Nature
+        </div>
+      </div>
+
+      <!-- ভবিষ্যতে নতুন ছবি এখানে যোগ করবেন -->
+
+    </div>
+  </div>
 </section>
 
-
-
-
-
-
-
 <style>
-.download-btn {
-  display: inline-block;
-  padding: 10px 18px;
-  margin: 10px;
-  background: #168447;
-  color: white;
-  text-decoration: none;
-  border-radius: 8px;
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
 }
 
-#imageViewer {
-  display: none;
-  position: fixed;
-  z-index: 99999;
-  inset: 0;
-  background: rgba(0,0,0,0.95);
-  justify-content: center;
-  align-items: center;
+.gallery-item {
+  background: linear-gradient(145deg, #17332e, #102522);
+  border: 1px solid rgba(238,198,110,.3);
+  border-radius: 20px;
+  padding: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+  transition: .3s;
 }
 
-#imageViewer img {
-  max-width: 95%;
-  max-height: 90vh;
-  object-fit: contain;
+.gallery-item:hover {
+  transform: translateY(-5px);
+  border-color: #eec66e;
+  box-shadow: 0 15px 35px rgba(0,0,0,.35);
 }
 
-#imageViewer span {
-  position: absolute;
-  top: 15px;
-  right: 25px;
-  color: white;
-  font-size: 40px;
-  cursor: pointer;
+.gallery-item img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+  border-radius: 13px;
+  cursor: zoom-in;
+}
 
+.gallery-caption {
+  text-align: center;
+  color: #eec66e;
+  padding: 15px 5px 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
 
-  
+@media(max-width:760px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .gallery-item img {
+    height: 340px;
+  }
 }
 </style>
 
-<script>
-function openImage(src) {
-  document.getElementById('fullImage').src = src;
-  document.getElementById('imageViewer').style.display = 'flex';
-}
-</script>
+**
   
-<div class="gallery-item">
-<img src="Schoolboy%20Portrait%20in%20Nature.png"
-alt="Personal Gallery Photo" class="gallery-photo" loading="lazy">
-<div class="gallery-caption">Personal Memories</div>
-</div>
-</div>
-</div>
-</section>
+
+
 
   
 <section id="video">
