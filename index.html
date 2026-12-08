@@ -364,6 +364,81 @@ alt="Personal Gallery Photo" class="gallery-photo" loading="lazy">
 </div>
 </section>
 
+
+
+
+<div class="gallery-item">
+  <img
+    src="Schoolboy%20Portrait%20in%20Nature.png"
+    alt="Schoolboy Portrait in Nature"
+    class="gallery-photo"
+    loading="lazy"
+    onclick="openImage(this.src)"
+  >
+
+  <div class="gallery-caption">
+    Schoolboy Portrait in Nature
+  </div>
+
+  <a href="Schoolboy%20Portrait%20in%20Nature.png"
+     download="Schoolboy-Portrait-in-Nature.png"
+     class="download-btn">
+    ⬇ Download Photo
+  </a>
+</div>
+
+<div id="imageViewer" onclick="this.style.display='none'">
+  <span>×</span>
+  <img id="fullImage" src="" alt="Full Size Photo">
+</div>
+
+<style>
+.download-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  margin: 10px;
+  background: #168447;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+#imageViewer {
+  display: none;
+  position: fixed;
+  z-index: 99999;
+  inset: 0;
+  background: rgba(0,0,0,0.95);
+  justify-content: center;
+  align-items: center;
+}
+
+#imageViewer img {
+  max-width: 95%;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+#imageViewer span {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+
+
+  
+}
+</style>
+
+<script>
+function openImage(src) {
+  document.getElementById('fullImage').src = src;
+  document.getElementById('imageViewer').style.display = 'flex';
+}
+</script>
+  
 <div class="gallery-item">
 <img src="Schoolboy%20Portrait%20in%20Nature.png"
 alt="Personal Gallery Photo" class="gallery-photo" loading="lazy">
@@ -372,6 +447,7 @@ alt="Personal Gallery Photo" class="gallery-photo" loading="lazy">
 </div>
 </div>
 </section>
+
   
 <section id="video">
 <div class="container">
