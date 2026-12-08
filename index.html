@@ -314,113 +314,333 @@ alt="Md. Robiul Islam">
 </div>
 </section>
 
-**
+_
   
 
-<!-- PHOTO GALLERY -->
-<section id="gallery">
+
+<!-- ================= PHOTO GALLERY START ================= -->
+
+<style>
+.photo-gallery {
+  padding: 55px 15px;
+}
+
+.photo-gallery .gallery-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.photo-gallery .gallery-heading h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.photo-gallery .gallery-heading p {
+  color: var(--muted);
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.photo-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 10px;
+  overflow: hidden;
+  box-shadow: 0 7px 22px rgba(0,0,0,.08);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+  cursor: zoom-in;
+  transition: transform .3s;
+}
+
+.photo-card img:hover {
+  transform: scale(1.025);
+}
+
+.photo-caption {
+  text-align: center;
+  padding: 13px 5px 6px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.add-photo-here {
+  display: none;
+}
+
+/* Full screen photo viewer */
+.photo-viewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(0,0,0,.97);
+  align-items: center;
+  justify-content: center;
+  padding: 75px 12px 90px;
+}
+
+.photo-viewer.active {
+  display: flex;
+}
+
+.photo-viewer img {
+  max-width: 95%;
+  max-height: 75vh;
+  object-fit: contain;
+  transform: scale(1);
+  transition: transform .2s ease;
+}
+
+.viewer-controls {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  left: 10px;
+  right: 10px;
+}
+
+.viewer-top {
+  top: 15px;
+}
+
+.viewer-bottom {
+  bottom: 17px;
+}
+
+.viewer-controls button {
+  background: #252525;
+  color: white;
+  border: 1px solid #777;
+  border-radius: 9px;
+  padding: 11px 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.viewer-controls button:hover {
+  background: #16834a;
+}
+
+@media(max-width:650px) {
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-card img {
+    height: 300px;
+  }
+
+  .photo-gallery .gallery-heading h2 {
+    font-size: 25px;
+  }
+
+  .viewer-controls {
+    gap: 5px;
+  }
+
+  .viewer-controls button {
+    padding: 10px 11px;
+    font-size: 13px;
+  }
+}
+</style>
+
+<section class="photo-gallery" id="gallery">
   <div class="container">
 
-    <h2 class="section-title">আমার <span>ফটো গ্যালারি</span></h2>
-    <p class="section-subtitle">
-      My Personal Photo Collection
-      <br>ছবিতে ক্লিক করে বড় করে দেখুন ও ডাউনলোড করুন
-    </p>
+    <div class="gallery-heading">
+      <h2>My Photo Gallery</h2>
+      <p>Some Beautiful Personal Memories</p>
+    </div>
 
-    <div class="gallery-grid" id="galleryGrid">
+    <div class="photo-grid" id="photoGrid">
 
       <!-- PHOTO 1 -->
-      <div class="gallery-item">
+      <div class="photo-card">
         <img src="Warm%20Autumn%20Portrait%20in%20a%20Colorful%20Park.png"
-             alt="My Portrait"
-             class="gallery-photo"
-             loading="lazy">
-        <div class="gallery-caption">My Portrait</div>
+             alt="My Portrait" class="gallery-photo" loading="lazy">
+        <div class="photo-caption">My Portrait</div>
       </div>
 
       <!-- PHOTO 2 -->
-      <div class="gallery-item">
+      <div class="photo-card">
         <img src="Modern%20Corridor%20Portrait%20with%20Smiling%20Boy.png"
-             alt="Personal Memories"
-             class="gallery-photo"
-             loading="lazy">
-        <div class="gallery-caption">Personal Memories</div>
+             alt="Personal Memories" class="gallery-photo" loading="lazy">
+        <div class="photo-caption">Personal Memories</div>
       </div>
 
       <!-- PHOTO 3 -->
-      <div class="gallery-item">
+      <div class="photo-card">
         <img src="Schoolboy%20Portrait%20in%20Nature.png"
-             alt="Schoolboy Portrait in Nature"
-             class="gallery-photo"
-             loading="lazy">
-        <div class="gallery-caption">
-          Schoolboy Portrait in Nature
-        </div>
+             alt="Schoolboy Portrait" class="gallery-photo" loading="lazy">
+        <div class="photo-caption">Schoolboy Portrait</div>
       </div>
 
-      <!-- ভবিষ্যতে নতুন ছবি এখানে যোগ করবেন -->
+      <!-- ====================================== -->
+      <!-- FUTURE PHOTO ADDING PLACE              -->
+      <!-- নতুন ছবি যোগ করতে নিচের নমুনা কপি করুন -->
+      <!-- ====================================== -->
+
+      <!-- নতুন ছবির কোড এখানে বসাবেন -->
+
+      <!--
+      <div class="photo-card">
+        <img src="New-Photo.png"
+             alt="New Photo" class="gallery-photo" loading="lazy">
+        <div class="photo-caption">New Photo</div>
+      </div>
+      -->
 
     </div>
   </div>
 </section>
 
-<style>
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-}
+<!-- FULL SCREEN PHOTO VIEWER -->
+<div class="photo-viewer" id="photoViewer">
 
-.gallery-item {
-  background: linear-gradient(145deg, #17332e, #102522);
-  border: 1px solid rgba(238,198,110,.3);
-  border-radius: 20px;
-  padding: 12px;
-  overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0,0,0,.25);
-  transition: .3s;
-}
+  <div class="viewer-controls viewer-top">
+    <button type="button" onclick="galleryZoomOut()">− Zoom Out</button>
+    <button type="button" onclick="galleryZoomIn()">+ Zoom In</button>
+    <button type="button" onclick="galleryResetZoom()">Reset</button>
+    <button type="button" onclick="galleryClose()">✕ Close</button>
+  </div>
 
-.gallery-item:hover {
-  transform: translateY(-5px);
-  border-color: #eec66e;
-  box-shadow: 0 15px 35px rgba(0,0,0,.35);
-}
+  <img id="largeGalleryImage" src="" alt="Gallery Photo">
 
-.gallery-item img {
-  width: 100%;
-  height: 360px;
-  object-fit: cover;
-  display: block;
-  border-radius: 13px;
-  cursor: zoom-in;
-}
+  <div class="viewer-controls viewer-bottom">
+    <button type="button" onclick="galleryPrevious()">❮ Previous</button>
+    <button type="button" onclick="galleryDownload()">⬇ Download</button>
+    <button type="button" onclick="galleryNext()">Next ❯</button>
+  </div>
 
-.gallery-caption {
-  text-align: center;
-  color: #eec66e;
-  padding: 15px 5px 8px;
-  font-size: 15px;
-  font-weight: 600;
-}
+</div>
 
-@media(max-width:760px) {
-  .gallery-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
+<script>
+(function () {
+  const viewer = document.getElementById("photoViewer");
+  const largeImage = document.getElementById("largeGalleryImage");
+  const grid = document.getElementById("photoGrid");
+
+  let currentIndex = 0;
+  let zoom = 1;
+
+  function getPhotos() {
+    return Array.from(grid.querySelectorAll(".gallery-photo"));
   }
 
-  .gallery-item img {
-    height: 340px;
-  }
-}
-</style>
+  function showPhoto(index) {
+    const photos = getPhotos();
+    if (!photos.length) return;
 
-**
+    currentIndex = (index + photos.length) % photos.length;
+    largeImage.src = photos[currentIndex].src;
+    largeImage.alt = photos[currentIndex].alt || "Gallery Photo";
+
+    galleryResetZoom();
+    viewer.classList.add("active");
+    document.body.style.overflow = "hidden";
+  }
+
+  grid.addEventListener("click", function (event) {
+    const photo = event.target.closest(".gallery-photo");
+    if (!photo) return;
+
+    showPhoto(getPhotos().indexOf(photo));
+  });
+
+  window.galleryClose = function () {
+    viewer.classList.remove("active");
+    document.body.style.overflow = "";
+  };
+
+  window.galleryZoomIn = function () {
+    zoom = Math.min(zoom + 0.25, 4);
+    largeImage.style.transform = "scale(" + zoom + ")";
+  };
+
+  window.galleryZoomOut = function () {
+    zoom = Math.max(zoom - 0.25, 0.5);
+    largeImage.style.transform = "scale(" + zoom + ")";
+  };
+
+  window.galleryResetZoom = function () {
+    zoom = 1;
+    largeImage.style.transform = "scale(1)";
+  };
+
+  window.galleryNext = function () {
+    showPhoto(currentIndex + 1);
+  };
+
+  window.galleryPrevious = function () {
+    showPhoto(currentIndex - 1);
+  };
+
+  window.galleryDownload = async function () {
+    if (!largeImage.src) return;
+
+    try {
+      const response = await fetch(largeImage.src);
+      if (!response.ok) throw new Error("Download failed");
+
+      const blob = await response.blob();
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+
+      link.href = url;
+      link.download = largeImage.alt.replace(/[^a-z0-9-_]/gi, "-") + ".png";
+
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+
+      setTimeout(function () {
+        URL.revokeObjectURL(url);
+      }, 1000);
+
+    } catch (error) {
+      const link = document.createElement("a");
+      link.href = largeImage.src;
+      link.download = "gallery-photo";
+      link.target = "_blank";
+      link.click();
+    }
+  };
+
+  viewer.addEventListener("click", function (event) {
+    if (event.target === viewer) galleryClose();
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (!viewer.classList.contains("active")) return;
+
+    if (event.key === "Escape") galleryClose();
+    if (event.key === "ArrowRight") galleryNext();
+    if (event.key === "ArrowLeft") galleryPrevious();
+    if (event.key === "+") galleryZoomIn();
+    if (event.key === "-") galleryZoomOut();
+  });
+})();
+</script>
+
+<!-- ================= PHOTO GALLERY END ================= -->
+
+    
   
-
-
-
   
 <section id="video">
 <div class="container">
