@@ -314,7 +314,7 @@ alt="Md. Robiul Islam">
 </div>
 </section>
 
-_
+-
   
 
 
@@ -641,25 +641,312 @@ _
 
     
   
-  
-<section id="video">
-<div class="container">
-<h2 class="section-title">আমার <span>ভিডিও গ্যালারি</span></h2>
-<p class="section-subtitle">Watch & Download Video</p>
-<div class="video-card">
-<div class="video-frame">
-<iframe src="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/preview"
-allow="autoplay; fullscreen" allowfullscreen title="My Video"></iframe>
-</div>
-<div class="video-actions">
-<a class="btn" href="https://drive.google.com/uc?export=download&id=1F8oWNmzfT865400ir_CZ-IY0hdDliwmy"
-target="_blank" rel="noopener">
-<i class="fa-solid fa-download"></i> ভিডিও ডাউনলোড
-</a>
-</div>
-</div>
-</div>
+<!-- =========================================
+     MODERN VIDEO GALLERY
+     ========================================= -->
+
+<style>
+.modern-video-gallery {
+  padding: 55px 15px;
+}
+
+.modern-video-gallery .video-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.modern-video-gallery .video-heading h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.modern-video-gallery .video-heading p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.modern-video-card {
+  max-width: 900px;
+  margin: auto;
+  padding: 16px;
+  border-radius: 22px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 35px rgba(0,0,0,.12);
+}
+
+.modern-video-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.modern-video-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.modern-video-info {
+  text-align: center;
+  padding: 20px 8px 12px;
+}
+
+.modern-video-info h3 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.modern-video-info p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.modern-video-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 0 5px;
+}
+
+.modern-video-controls button,
+.modern-video-controls a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 11px;
+  background: var(--green);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.modern-video-controls button:hover,
+.modern-video-controls a:hover {
+  opacity: .82;
+  transform: translateY(-2px);
+}
+
+.modern-video-controls button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.video-position {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding-top: 12px;
+}
+
+@media(max-width:600px) {
+  .modern-video-gallery {
+    padding: 35px 12px;
+  }
+
+  .modern-video-heading h2 {
+    font-size: 25px;
+  }
+
+  .modern-video-card {
+    padding: 9px;
+    border-radius: 16px;
+  }
+
+  .modern-video-info h3 {
+    font-size: 19px;
+  }
+
+  .modern-video-controls {
+    gap: 7px;
+  }
+
+  .modern-video-controls button,
+  .modern-video-controls a {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+}
+</style>
+
+<section id="video" class="modern-video-gallery">
+  <div class="container">
+
+    <div class="video-heading">
+      <h2 class="section-title">
+        আমার <span>ভিডিও গ্যালারি</span>
+      </h2>
+      <p>Watch & Download My Videos</p>
+    </div>
+
+    <div class="modern-video-card">
+
+      <!-- VIDEO PLAYER -->
+      <div class="modern-video-frame">
+        <iframe
+          id="myVideoPlayer"
+          src="https://drive.google.com/file/d/1F8oWNmzfT865400ir_CZ-IY0hdDliwmy/preview"
+          allow="autoplay; fullscreen"
+          allowfullscreen
+          title="My Video">
+        </iframe>
+      </div>
+
+      <!-- VIDEO TITLE -->
+      <div class="modern-video-info">
+        <h3 id="myVideoTitle">My First Video</h3>
+        <p>Personal Video Collection</p>
+      </div>
+
+      <!-- VIDEO BUTTONS -->
+      <div class="modern-video-controls">
+
+        <button type="button" id="previousVideo">
+          ❮ Previous
+        </button>
+
+        <a id="downloadMyVideo"
+           href="https://drive.google.com/uc?export=download&id=1F8oWNmzfT865400ir_CZ-IY0hdDliwmy"
+           target="_blank"
+           rel="noopener">
+          <i class="fa-solid fa-download"></i>
+          Download
+        </a>
+
+        <button type="button" id="nextVideo">
+          Next ❯
+        </button>
+
+      </div>
+
+      <!-- VIDEO NUMBER -->
+      <div class="video-position" id="myVideoCounter">
+        ভিডিও ১ / ৫
+      </div>
+
+    </div>
+  </div>
 </section>
+
+<script>
+(function () {
+
+  /* =========================================
+     VIDEO LIST
+     ভবিষ্যতে নতুন ভিডিও যোগ করার জায়গা
+     ========================================= */
+
+  const myVideos = [
+
+    // VIDEO 1 - আপনার বর্তমান ভিডিও
+    {
+      id: "1F8oWNmzfT865400ir_CZ-IY0hdDliwmy",
+      title: "My First Video"
+    },
+
+    // VIDEO 2 - নতুন ভিডিও
+    {
+      id: "PASTE_SECOND_VIDEO_ID_HERE",
+      title: "My Second Video"
+    },
+
+    // VIDEO 3 - নতুন ভিডিও
+    {
+      id: "PASTE_THIRD_VIDEO_ID_HERE",
+      title: "My Third Video"
+    },
+
+    // VIDEO 4 - নতুন ভিডিও
+    {
+      id: "PASTE_FOURTH_VIDEO_ID_HERE",
+      title: "My Fourth Video"
+    },
+
+    // VIDEO 5 - নতুন ভিডিও
+    {
+      id: "PASTE_FIFTH_VIDEO_ID_HERE",
+      title: "My Fifth Video"
+    }
+
+  ];
+
+  /* =========================================
+     VIDEO GALLERY FUNCTIONS
+     ========================================= */
+
+  const player = document.getElementById("myVideoPlayer");
+  const title = document.getElementById("myVideoTitle");
+  const counter = document.getElementById("myVideoCounter");
+  const download = document.getElementById("downloadMyVideo");
+  const previousButton = document.getElementById("previousVideo");
+  const nextButton = document.getElementById("nextVideo");
+
+  // শুধু পূরণ করা ভিডিওগুলো ব্যবহার করবে
+  const validVideos = myVideos.filter(function(video) {
+    return video.id &&
+      !video.id.startsWith("PASTE_") &&
+      video.id.trim() !== "";
+  });
+
+  let currentVideo = 0;
+
+  function showVideo(index) {
+
+    if (validVideos.length === 0) return;
+
+    currentVideo =
+      (index + validVideos.length) % validVideos.length;
+
+    const video = validVideos[currentVideo];
+
+    player.src =
+      "https://drive.google.com/file/d/" +
+      video.id + "/preview";
+
+    title.textContent = video.title;
+
+    counter.textContent =
+      "ভিডিও " + (currentVideo + 1) +
+      " / " + validVideos.length;
+
+    download.href =
+      "https://drive.google.com/uc?export=download&id=" +
+      video.id;
+
+    previousButton.disabled = validVideos.length < 2;
+    nextButton.disabled = validVideos.length < 2;
+  }
+
+  previousButton.addEventListener("click", function() {
+    showVideo(currentVideo - 1);
+  });
+
+  nextButton.addEventListener("click", function() {
+    showVideo(currentVideo + 1);
+  });
+
+  // প্রথম ভিডিও দেখাবে
+  showVideo(0);
+
+})();
+</script>
+
+<!-- ============ MODERN VIDEO GALLERY END ============ -->
+
+  
+
 
 <section id="contact">
 <div class="container">
