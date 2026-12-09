@@ -641,23 +641,19 @@ alt="Md. Robiul Islam">
 
     
   
+
 <!-- =========================================
      MODERN VIDEO GALLERY START
      ========================================= -->
 
 <style>
 .modern-video-gallery {
-  padding: 55px 15px;
+  padding: 50px 15px;
 }
 
 .modern-video-gallery .video-heading {
   text-align: center;
   margin-bottom: 28px;
-}
-
-.modern-video-gallery .video-heading h2 {
-  font-size: 30px;
-  margin-bottom: 8px;
 }
 
 .modern-video-gallery .video-heading p {
@@ -676,6 +672,7 @@ alt="Md. Robiul Islam">
 }
 
 .modern-video-frame {
+  position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
   background: #000;
@@ -684,9 +681,13 @@ alt="Md. Robiul Islam">
 }
 
 .modern-video-frame iframe {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
+  display: block;
   border: 0;
+  background: #000;
 }
 
 .modern-video-info {
@@ -720,7 +721,7 @@ alt="Md. Robiul Islam">
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 12px 18px;
+  padding: 12px 17px;
   border: none;
   border-radius: 11px;
   background: var(--green);
@@ -734,7 +735,7 @@ alt="Md. Robiul Islam">
 
 .modern-video-controls button:hover,
 .modern-video-controls a:hover {
-  opacity: .82;
+  opacity: .85;
   transform: translateY(-2px);
 }
 
@@ -742,13 +743,6 @@ alt="Md. Robiul Islam">
   opacity: .45;
   cursor: not-allowed;
   transform: none;
-}
-
-.video-position {
-  text-align: center;
-  color: var(--muted);
-  font-size: 13px;
-  padding-top: 12px;
 }
 
 .video-fullscreen-action {
@@ -766,17 +760,16 @@ alt="Md. Robiul Islam">
   font-size: 14px;
 }
 
-.video-fullscreen-action button:hover {
-  background: var(--green);
+.video-position {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding-top: 12px;
 }
 
 @media(max-width:600px) {
   .modern-video-gallery {
     padding: 35px 12px;
-  }
-
-  .modern-video-heading h2 {
-    font-size: 25px;
   }
 
   .modern-video-card {
@@ -801,7 +794,6 @@ alt="Md. Robiul Islam">
 </style>
 
 <section id="video" class="modern-video-gallery">
-
   <div class="container">
 
     <div class="video-heading">
@@ -852,7 +844,7 @@ alt="Md. Robiul Islam">
 
       </div>
 
-      <!-- FULL SCREEN BUTTON -->
+      <!-- FULL SCREEN -->
       <div class="video-fullscreen-action">
         <button type="button" id="videoFullscreenButton">
           <i class="fa-solid fa-expand"></i>
@@ -879,7 +871,7 @@ alt="Md. Robiul Islam">
 
   const myVideos = [
 
-    // VIDEO 1 - আপনার বর্তমান ভিডিও
+    // VIDEO 1 - বর্তমান ভিডিও
     {
       id: "1F8oWNmzfT865400ir_CZ-IY0hdDliwmy",
       title: "My First Video"
@@ -929,7 +921,7 @@ alt="Md. Robiul Islam">
   const fullscreenButton =
     document.getElementById("videoFullscreenButton");
 
-  // খালি নমুনাগুলো বাদ দিয়ে পূরণ করা ভিডিও ব্যবহার
+  // খালি নমুনা বাদ দিয়ে ভিডিও নির্বাচন
   const validVideos = myVideos.filter(function(video) {
     return video.id &&
       !video.id.startsWith("PASTE_") &&
@@ -977,12 +969,13 @@ alt="Md. Robiul Islam">
   fullscreenButton.addEventListener("click", async function() {
 
     try {
+      // আগে iframe-কে Full Screen করার চেষ্টা
       if (player.requestFullscreen) {
         await player.requestFullscreen();
       } else if (player.webkitRequestFullscreen) {
         player.webkitRequestFullscreen();
       } else {
-        alert("আপনার ব্রাউজারে Full Screen সুবিধাটি পাওয়া যাচ্ছে না।");
+        alert("ভিডিও প্লেয়ারের নিজস্ব Full Screen আইকন ব্যবহার করুন।");
       }
     } catch (error) {
       alert("ভিডিও প্লেয়ারের Full Screen আইকন ব্যবহার করুন।");
