@@ -995,388 +995,253 @@ alt="Md. Robiul Islam">
 
 
 
-<!-- =========================================
-     MODERN DIGITAL CONTACT SECTION
-     ========================================= -->
-
 <style>
-/* Contact section */
 .digital-contact {
-  padding: 55px 15px;
+  padding: 35px 15px;
 }
-
-.digital-contact-heading {
+.digital-contact .digital-title,
+.digital-contact .digital-subtitle {
   text-align: center;
-  margin-bottom: 30px;
 }
-
-.digital-contact-heading .contact-subtitle {
-  color: var(--muted);
-  margin-top: 8px;
+.digital-contact .digital-subtitle {
+  margin-bottom: 25px;
 }
-
-/* Contact cards */
-.digital-contact-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  max-width: 850px;
-  margin: auto;
-}
-
-.digital-contact-card {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  padding: 19px;
-  border-radius: 16px;
-  background: var(--panel);
-  border: 1px solid var(--border);
-  text-decoration: none;
-  color: var(--text);
-  box-shadow: 0 7px 22px rgba(0,0,0,.07);
-  transition: .25s;
-  min-width: 0;
-}
-
-.digital-contact-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--green);
-  box-shadow: 0 10px 25px rgba(0,0,0,.13);
-}
-
-.contact-icon-box {
-  width: 49px;
-  height: 49px;
-  min-width: 49px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 14px;
-  color: white;
-  font-size: 21px;
-}
-
-.contact-phone-icon {
-  background: linear-gradient(135deg,#00c878,#087bdb);
-}
-
-.contact-email-icon {
-  background: linear-gradient(135deg,#ff7043,#e52e71);
-}
-
-.contact-card-info {
-  min-width: 0;
-}
-
-.contact-card-info small {
-  display: block;
-  color: var(--muted);
-  font-size: 12px;
-  margin-bottom: 5px;
-}
-
-.contact-card-info strong {
-  display: block;
-  font-size: 14px;
-  overflow-wrap: anywhere;
-}
-
-/* Social media */
-.digital-social-title {
-  text-align: center;
-  margin: 45px 0 22px;
-  color: var(--gold);
-  font-size: 24px;
-}
-
+.digital-contact-grid,
 .digital-social-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
   gap: 15px;
-  max-width: 850px;
-  margin: auto;
 }
-
+.digital-contact-card,
 .digital-social-card {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 10px;
-  min-height: 115px;
-  padding: 17px 8px;
-  border-radius: 17px;
-  background: var(--panel);
-  border: 1px solid var(--border);
-  color: var(--text);
+  gap: 12px;
+  padding: 17px 12px;
+  border: 1px solid var(--border, #ddd);
+  border-radius: 16px;
+  background: var(--panel, #fff);
+  color: var(--text, #222);
   text-decoration: none;
-  box-shadow: 0 6px 18px rgba(0,0,0,.07);
   transition: .25s;
-  text-align: center;
+  overflow-wrap: anywhere;
 }
-
+.digital-contact-card:hover,
 .digital-social-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 25px rgba(0,0,0,.13);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px #0002;
 }
-
+.digital-contact-card i,
 .digital-social-card i {
-  font-size: 31px;
+  font-size: 29px;
+  min-width: 32px;
 }
-
-.digital-social-card span {
-  font-size: 13px;
-  font-weight: 700;
-}
-
-/* Brand logo colors */
-.social-facebook i { color: #1877F2; }
-.social-instagram i {
-  background: linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.social-youtube i { color: #FF0033; }
-.social-tiktok i { color: #25F4EE; text-shadow: 2px 2px #FE2C55; }
-.social-threads i { color: var(--text); }
-
-/* Future add area */
-.digital-add-note {
-  max-width: 850px;
-  margin: 25px auto 0;
-  padding: 14px;
-  border: 1px dashed var(--border);
-  border-radius: 13px;
-  text-align: center;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* Thank you area */
-.digital-thank-you {
-  max-width: 850px;
-  margin: 38px auto 0;
-  padding: 27px 15px;
-  text-align: center;
-  border-radius: 19px;
-  background: linear-gradient(120deg,#087bdb,#7736c9,#e52e71);
-  color: white;
-  font-weight: 600;
-  line-height: 2;
-  box-shadow: 0 10px 25px rgba(0,0,0,.13);
-}
-
-.digital-thank-you i {
+.digital-contact-card small {
   display: block;
-  font-size: 27px;
-  margin-bottom: 8px;
+  color: var(--muted, #777);
+  margin-bottom: 5px;
 }
+.digital-contact-card strong {
+  font-size: 13px;
+}
+.digital-social-card span {
+  font-weight: 600;
+  font-size: 14px;
+}
+.digital-contact .whatsapp i { color: #25D366; }
+.digital-contact .facebook i { color: #1877F2; }
+.digital-contact .instagram i { color: #E1306C; }
+.digital-contact .youtube i { color: #FF0000; }
+.digital-contact .tiktok i { color: #111; }
+.digital-contact .threads i { color: #888; }
+.digital-contact .email i { color: #EA4335; }
+.digital-contact .phone i { color: #16A085; }
 
-/* Mobile design */
-@media(max-width:650px) {
-  .digital-contact {
-    padding: 38px 12px;
-  }
-
-  .digital-contact-grid {
-    grid-template-columns: 1fr;
-    gap: 11px;
-  }
-
-  .digital-contact-card {
-    padding: 15px;
-  }
-
-  .digital-social-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 11px;
-  }
-
-  .digital-social-card {
-    min-height: 105px;
-  }
-
-  .digital-social-title {
-    font-size: 21px;
-  }
+.digital-thanks {
+  text-align: center;
+  margin-top: 35px;
+  padding: 22px 12px;
+  border-radius: 16px;
+  background: linear-gradient(120deg,#ff7a18,#e52e71,#6a5af9);
+  color: white;
+  font-weight: bold;
+  line-height: 1.8;
 }
 </style>
 
 <section id="contact" class="digital-contact">
-
   <div class="container">
 
-    <!-- CONTACT HEADING -->
-    <div class="digital-contact-heading">
-      <h2 class="section-title">
-        আমার <span>সঙ্গে যোগাযোগ</span>
-      </h2>
-      <p class="contact-subtitle">
-        Get in Touch | Contact Information
-      </p>
-    </div>
+    <h2 class="section-title digital-title">
+      আমার <span>সঙ্গে যোগাযোগ</span>
+    </h2>
+    <p class="section-subtitle digital-subtitle">
+      Contact & Connect With Me
+    </p>
 
-    <!-- PHONE AND EMAIL -->
+    <h3 style="text-align:center;margin:25px 0 15px;">📱 WhatsApp</h3>
+
     <div class="digital-contact-grid">
 
-      <!-- MOBILE 1 -->
-      <a class="digital-contact-card"
-         href="tel:01917943596">
-        <div class="contact-icon-box contact-phone-icon">
-          <i class="fa-solid fa-phone"></i>
-        </div>
-        <div class="contact-card-info">
-          <small>Mobile Number 01</small>
+      <a class="digital-contact-card whatsapp"
+         href="https://wa.me/8801917943596"
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+        <div>
+          <small>WhatsApp Number 1</small>
           <strong>01917943596</strong>
         </div>
       </a>
 
-      <!-- MOBILE 2 -->
-      <a class="digital-contact-card"
-         href="tel:01725454090">
-        <div class="contact-icon-box contact-phone-icon">
-          <i class="fa-solid fa-phone"></i>
-        </div>
-        <div class="contact-card-info">
-          <small>Mobile Number 02</small>
-          <strong>01725454090</strong>
+      <a class="digital-contact-card whatsapp"
+         href="https://wa.me/8801715454090"
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+        <div>
+          <small>WhatsApp Number 2</small>
+          <strong>01715454090</strong>
         </div>
       </a>
 
-      <!-- EMAIL 1 -->
-      <a class="digital-contact-card"
-         href="mailto:irabiul941@gmail.com">
-        <div class="contact-icon-box contact-email-icon">
-          <i class="fa-solid fa-envelope"></i>
-        </div>
-        <div class="contact-card-info">
-          <small>Email Address 01</small>
-          <strong>irabiul941@gmail.com</strong>
-        </div>
-      </a>
+      <!-- FUTURE WHATSAPP ADDING PLACE
+      নতুন WhatsApp যোগ করতে নিচের নমুনা কপি করুন।
+      নম্বরের শুরুতে 880 ব্যবহার করবেন, 0 বাদ দিয়ে।
 
-      <!-- EMAIL 2 -->
-      <a class="digital-contact-card"
-         href="mailto:irabiul941@outlook.com">
-        <div class="contact-icon-box contact-email-icon">
-          <i class="fa-solid fa-envelope"></i>
-        </div>
-        <div class="contact-card-info">
-          <small>Email Address 02</small>
-          <strong>irabiul941@outlook.com</strong>
-        </div>
-      </a>
-
-      <!-- =================================
-           FUTURE CONTACT ADDING PLACE
-           নতুন নম্বর বা ইমেইল এখানে যোগ করুন
-           ================================= -->
-
-      <!--
-      <a class="digital-contact-card" href="tel:YOUR_NUMBER">
-        <div class="contact-icon-box contact-phone-icon">
-          <i class="fa-solid fa-phone"></i>
-        </div>
-        <div class="contact-card-info">
-          <small>Mobile Number 03</small>
-          <strong>YOUR NUMBER</strong>
+      <a class="digital-contact-card whatsapp"
+         href="https://wa.me/880XXXXXXXXXX"
+         target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-whatsapp"></i>
+        <div>
+          <small>WhatsApp Number 3</small>
+          <strong>আপনার নতুন নম্বর</strong>
         </div>
       </a>
       -->
 
     </div>
 
-    <!-- SOCIAL MEDIA HEADING -->
-    <h3 class="digital-social-title">
-      <i class="fa-solid fa-globe"></i>
-      Connect With Me
-    </h3>
+    <h3 style="text-align:center;margin:30px 0 15px;">☎ Contact Information</h3>
 
-    <!-- SOCIAL MEDIA LINKS -->
+    <div class="digital-contact-grid">
+
+      <a class="digital-contact-card phone" href="tel:01917943596">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <small>Mobile Number 1</small>
+          <strong>01917943596</strong>
+        </div>
+      </a>
+
+      <a class="digital-contact-card phone" href="tel:01715454090">
+        <i class="fa-solid fa-phone"></i>
+        <div>
+          <small>Mobile Number 2</small>
+          <strong>01715454090</strong>
+        </div>
+      </a>
+
+      <a class="digital-contact-card email" href="mailto:irabiul941@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+        <div>
+          <small>Email Address 1</small>
+          <strong>irabiul941@gmail.com</strong>
+        </div>
+      </a>
+
+      <a class="digital-contact-card email" href="mailto:irabiul941@outlook.com">
+        <i class="fa-solid fa-envelope"></i>
+        <div>
+          <small>Email Address 2</small>
+          <strong>irabiul941@outlook.com</strong>
+        </div>
+      </a>
+
+      <!-- FUTURE PHONE AND EMAIL ADDING PLACE
+      নতুন ফোন বা ইমেইল যোগ করতে নিচের নমুনা কপি করুন।
+
+      ফোন:
+      <a class="digital-contact-card phone" href="tel:আপনার-নম্বর">
+        <i class="fa-solid fa-phone"></i>
+        <div><small>New Mobile</small><strong>আপনার নম্বর</strong></div>
+      </a>
+
+      ইমেইল:
+      <a class="digital-contact-card email" href="mailto:আপনার-ইমেইল">
+        <i class="fa-solid fa-envelope"></i>
+        <div><small>New Email</small><strong>আপনার ইমেইল</strong></div>
+      </a>
+      -->
+
+    </div>
+
+    <h3 style="text-align:center;margin:35px 0 18px;">🌐 Connect With Me</h3>
+
     <div class="digital-social-grid">
 
-      <!-- FACEBOOK PROFILE -->
-      <a class="digital-social-card social-facebook"
+      <a class="digital-social-card facebook"
          href="https://www.facebook.com/md.robiul.islam.61117"
          target="_blank" rel="noopener noreferrer">
         <i class="fa-brands fa-facebook"></i>
         <span>Facebook Profile</span>
       </a>
 
-      <!-- FACEBOOK PAGE -->
-      <a class="digital-social-card social-facebook"
+      <a class="digital-social-card facebook"
          href="https://www.facebook.com/robiulislam454090"
          target="_blank" rel="noopener noreferrer">
         <i class="fa-brands fa-facebook"></i>
         <span>Facebook Page</span>
       </a>
 
-      <!-- INSTAGRAM -->
-      <a class="digital-social-card social-instagram"
+      <a class="digital-social-card instagram"
          href="https://www.instagram.com/rabiulislam8000"
          target="_blank" rel="noopener noreferrer">
         <i class="fa-brands fa-instagram"></i>
         <span>Instagram</span>
       </a>
 
-      <!-- YOUTUBE -->
-      <a class="digital-social-card social-youtube"
+      <a class="digital-social-card youtube"
          href="https://youtube.com/@robiulislam-96"
          target="_blank" rel="noopener noreferrer">
         <i class="fa-brands fa-youtube"></i>
         <span>YouTube</span>
       </a>
 
-      <!-- TIKTOK -->
-      <a class="digital-social-card social-tiktok"
+      <a class="digital-social-card tiktok"
          href="https://www.tiktok.com/@robiulislam3341"
          target="_blank" rel="noopener noreferrer">
         <i class="fa-brands fa-tiktok"></i>
         <span>TikTok</span>
       </a>
 
-      <!-- THREADS -->
-      <a class="digital-social-card social-threads"
+      <a class="digital-social-card threads"
          href="https://www.threads.com/@rabiulislam8000"
          target="_blank" rel="noopener noreferrer">
         <i class="fa-brands fa-threads"></i>
         <span>Threads</span>
       </a>
 
-      <!-- =================================
-           FUTURE SOCIAL MEDIA ADDING PLACE
-           নতুন সোশ্যাল লিংক এখানে যোগ করুন
-           ================================= -->
+      <!-- FUTURE SOCIAL MEDIA ADDING PLACE
+      নতুন Social Media যোগ করতে এই নমুনা কপি করুন।
+      লিংক, আইকন এবং নাম পরিবর্তন করবেন।
 
-      <!--
-      <a class="digital-social-card"
-         href="YOUR_NEW_SOCIAL_LINK"
+      <a class="digital-social-card facebook"
+         href="আপনার-নতুন-লিংক"
          target="_blank" rel="noopener noreferrer">
-        <i class="fa-brands fa-linkedin"></i>
-        <span>LinkedIn</span>
+        <i class="fa-brands fa-facebook"></i>
+        <span>নতুন Social Media</span>
       </a>
       -->
 
     </div>
 
-    <!-- FUTURE ADDITION NOTE -->
-    <div class="digital-add-note">
-      <i class="fa-solid fa-circle-plus"></i>
-      More Contact & Social Links Coming Soon
-    </div>
-
-    <!-- THANK YOU -->
-    <div class="digital-thank-you">
-      <i class="fa-solid fa-heart"></i>
-      Thank You for Visiting My Website.
-      <br>
-      আমার ওয়েবসাইট ভিজিট করার জন্য আন্তরিক ধন্যবাদ।
+    <div class="digital-thanks">
+      Thank You for Visiting My Website.<br>
+      আমার ওয়েবসাইট ভিজিট করার জন্য আন্তরিক ধন্যবাদ। ❤️
     </div>
 
   </div>
 </section>
+
 
 </main>
 <!-- CONTACT SECTION END -->
