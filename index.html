@@ -993,89 +993,104 @@ alt="Md. Robiul Islam">
      MODERN VIDEO GALLERY END
      ========================================= -->
 
-
-
-
+      
 
 <style>
-/* ===== COLORFUL DIGITAL CONTACT ===== */
+/* ===== ROBIUL ISLAM DIGITAL CONTACT ===== */
 .digital-contact {
-  padding: 40px 12px;
+  padding: 42px 14px;
   color: var(--text, #222);
 }
+
 .digital-contact .section-title,
 .digital-contact .section-subtitle {
   text-align: center;
 }
+
 .digital-heading {
   text-align: center;
-  font-size: 22px;
+  font-size: 23px;
   font-weight: 900;
-  margin: 32px 0 18px;
-  color: #7b2ff7;
+  margin: 35px 0 20px;
+  background: linear-gradient(90deg,#00b8ff,#7b2ff7,#ff2e93);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
+
 .digital-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 15px;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 16px;
 }
+
 .digital-card {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 15px;
   min-width: 0;
-  padding: 17px 14px;
-  border-radius: 16px;
+  padding: 19px 15px;
+  border-radius: 18px;
   background: var(--panel,#fff);
-  border: 2px solid #dedede;
-  text-decoration: none;
+  border: 2px solid var(--brand);
+  text-decoration: none !important;
   color: var(--text,#222) !important;
-  box-shadow: 0 4px 15px #00000012;
-  transition: .25s;
+  box-shadow: 0 5px 18px #00000012;
+  transition: .25s ease;
 }
+
 .digital-card:hover {
-  transform: translateY(-4px);
-  border-color: #8b5cf6;
-  box-shadow: 0 8px 22px #0002;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #00000020;
 }
-.digital-card .digital-icon {
-  width: 48px;
-  height: 48px;
-  min-width: 48px;
+
+.digital-icon {
+  width: 53px;
+  height: 53px;
+  min-width: 53px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 14px;
-  font-size: 27px;
-  color: white;
+  border-radius: 16px;
   background: var(--brand);
+  color: #fff !important;
+  font-size: 29px;
 }
-.digital-card .digital-info {
+
+.digital-info {
   min-width: 0;
+  flex: 1;
 }
-.digital-card .digital-label {
+
+.digital-label {
   display: block;
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 900;
   color: var(--brand);
-  margin-bottom: 5px;
+  margin-bottom: 6px;
+  letter-spacing: .4px;
 }
-.digital-card .digital-value {
+
+.digital-value {
   display: block;
-  font-size: 14px;
+  font-size: 15px;
+  line-height: 1.6;
   font-weight: 900;
   color: var(--text,#222) !important;
   overflow-wrap: anywhere;
-  line-height: 1.5;
+  word-break: break-word;
 }
-.digital-card .digital-action {
+
+.digital-action {
   display: block;
-  margin-top: 4px;
-  font-size: 11px;
-  color: var(--muted,#777);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--brand);
+  margin-top: 6px;
 }
-.brand-whatsapp { --brand:#20b95a; }
-.brand-phone { --brand:#087fbd; }
+
+.brand-whatsapp { --brand:#16b957; }
+.brand-phone { --brand:#0787c9; }
 .brand-email { --brand:#e34b4b; }
 .brand-facebook { --brand:#1877f2; }
 .brand-instagram { --brand:#d62976; }
@@ -1083,22 +1098,41 @@ alt="Md. Robiul Islam">
 .brand-tiktok { --brand:#222; }
 .brand-threads { --brand:#777; }
 
+.digital-add-note {
+  margin-top: 25px;
+  padding: 16px;
+  border-radius: 15px;
+  background: var(--panel,#fff);
+  border: 1px dashed #8b5cf6;
+  color: var(--text,#222);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
 .digital-thanks {
   margin-top: 32px;
-  padding: 24px 12px;
+  padding: 25px 12px;
+  border-radius: 20px;
   text-align: center;
-  border-radius: 18px;
-  color: white;
+  color: #fff;
+  font-size: 15px;
   font-weight: 900;
-  line-height: 1.9;
-  background: linear-gradient(110deg,#ff7a18,#e52e71,#7b2ff7,#00b8d9);
+  line-height: 2;
+  background: linear-gradient(
+    120deg,#ff7a18,#e52e71,#7b2ff7,#00b8d9
+  );
+  box-shadow: 0 8px 25px #0002;
 }
+
 @media(max-width:480px) {
   .digital-grid {
     grid-template-columns: 1fr;
   }
   .digital-card {
-    padding: 15px;
+    padding: 16px 13px;
+  }
+  .digital-value {
+    font-size: 14px;
   }
 }
 </style>
@@ -1110,93 +1144,133 @@ alt="Md. Robiul Islam">
       আমার <span>সঙ্গে যোগাযোগ</span>
     </h2>
     <p class="section-subtitle">
-      Contact Information & Social Media
+      Contact Me • Call • WhatsApp • Email • Social Media
     </p>
 
-    <!-- WHATSAPP -->
-    <h3 class="digital-heading">💬 WhatsApp</h3>
+    <!-- WHATSAPP NUMBERS -->
+    <h3 class="digital-heading">💬 WhatsApp Contact</h3>
+
     <div class="digital-grid">
 
       <a class="digital-card brand-whatsapp"
          href="https://wa.me/8801917943596"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-whatsapp"></i>
+        </span>
         <span class="digital-info">
-          <span class="digital-label">WHATSAPP NUMBER 1</span>
+          <span class="digital-label">WHATSAPP NUMBER 01</span>
           <span class="digital-value">01917943596</span>
-          <span class="digital-action">Click to Chat on WhatsApp</span>
+          <span class="digital-action">Message Me on WhatsApp →</span>
         </span>
       </a>
 
       <a class="digital-card brand-whatsapp"
          href="https://wa.me/8801715454090"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-whatsapp"></i>
+        </span>
         <span class="digital-info">
-          <span class="digital-label">WHATSAPP NUMBER 2</span>
+          <span class="digital-label">WHATSAPP NUMBER 02</span>
           <span class="digital-value">01715454090</span>
-          <span class="digital-action">Click to Chat on WhatsApp</span>
+          <span class="digital-action">Message Me on WhatsApp →</span>
         </span>
       </a>
 
-      <!-- FUTURE WHATSAPP ADDING PLACE -->
+      <!-- FUTURE WHATSAPP ADDING PLACE
+      নতুন WhatsApp যোগ করতে এই কার্ড কপি করুন।
+      দেশের কোড 880 দিয়ে শুরু করবেন, প্রথম 0 বাদ দেবেন।
+
+      <a class="digital-card brand-whatsapp"
+         href="https://wa.me/880XXXXXXXXXX"
+         target="_blank" rel="noopener noreferrer">
+        <span class="digital-icon"><i class="fa-brands fa-whatsapp"></i></span>
+        <span class="digital-info">
+          <span class="digital-label">WHATSAPP NUMBER 03</span>
+          <span class="digital-value">নতুন নম্বর</span>
+          <span class="digital-action">Message Me on WhatsApp →</span>
+        </span>
+      </a>
+      -->
 
     </div>
 
-    <!-- PHONE AND EMAIL -->
-    <h3 class="digital-heading">☎ Phone & Email</h3>
+    <!-- PHONE NUMBERS -->
+    <h3 class="digital-heading">📞 Call Me</h3>
+
     <div class="digital-grid">
 
       <a class="digital-card brand-phone" href="tel:01917943596">
-        <span class="digital-icon"><i class="fa-solid fa-phone"></i></span>
+        <span class="digital-icon">
+          <i class="fa-solid fa-phone"></i>
+        </span>
         <span class="digital-info">
-          <span class="digital-label">MOBILE NUMBER 1</span>
+          <span class="digital-label">MOBILE NUMBER 01</span>
           <span class="digital-value">01917943596</span>
-          <span class="digital-action">Tap to Call</span>
+          <span class="digital-action">Tap Here to Call →</span>
         </span>
       </a>
 
       <a class="digital-card brand-phone" href="tel:01715454090">
-        <span class="digital-icon"><i class="fa-solid fa-phone"></i></span>
+        <span class="digital-icon">
+          <i class="fa-solid fa-phone"></i>
+        </span>
         <span class="digital-info">
-          <span class="digital-label">MOBILE NUMBER 2</span>
+          <span class="digital-label">MOBILE NUMBER 02</span>
           <span class="digital-value">01715454090</span>
-          <span class="digital-action">Tap to Call</span>
+          <span class="digital-action">Tap Here to Call →</span>
         </span>
       </a>
 
+      <!-- FUTURE PHONE ADDING PLACE -->
+
+    </div>
+
+    <!-- EMAIL ADDRESSES -->
+    <h3 class="digital-heading">✉ Email Me</h3>
+
+    <div class="digital-grid">
+
       <a class="digital-card brand-email"
          href="mailto:irabiul941@gmail.com">
-        <span class="digital-icon"><i class="fa-solid fa-envelope"></i></span>
+        <span class="digital-icon">
+          <i class="fa-solid fa-envelope"></i>
+        </span>
         <span class="digital-info">
-          <span class="digital-label">EMAIL ADDRESS 1</span>
+          <span class="digital-label">EMAIL ADDRESS 01</span>
           <span class="digital-value">irabiul941@gmail.com</span>
-          <span class="digital-action">Send Email</span>
+          <span class="digital-action">Send Me an Email →</span>
         </span>
       </a>
 
       <a class="digital-card brand-email"
          href="mailto:irabiul941@outlook.com">
-        <span class="digital-icon"><i class="fa-solid fa-envelope"></i></span>
+        <span class="digital-icon">
+          <i class="fa-solid fa-envelope"></i>
+        </span>
         <span class="digital-info">
-          <span class="digital-label">EMAIL ADDRESS 2</span>
+          <span class="digital-label">EMAIL ADDRESS 02</span>
           <span class="digital-value">irabiul941@outlook.com</span>
-          <span class="digital-action">Send Email</span>
+          <span class="digital-action">Send Me an Email →</span>
         </span>
       </a>
 
-      <!-- FUTURE PHONE AND EMAIL ADDING PLACE -->
+      <!-- FUTURE EMAIL ADDING PLACE -->
 
     </div>
 
     <!-- SOCIAL MEDIA -->
-    <h3 class="digital-heading">🌐 My Social Media</h3>
+    <h3 class="digital-heading">🌐 Connect With Me</h3>
+
     <div class="digital-grid">
 
       <a class="digital-card brand-facebook"
          href="https://www.facebook.com/md.robiul.islam.61117"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-facebook"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-facebook"></i>
+        </span>
         <span class="digital-info">
           <span class="digital-label">FACEBOOK PROFILE</span>
           <span class="digital-value">Md. Robiul Islam</span>
@@ -1207,7 +1281,9 @@ alt="Md. Robiul Islam">
       <a class="digital-card brand-facebook"
          href="https://www.facebook.com/robiulislam454090"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-facebook"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-facebook"></i>
+        </span>
         <span class="digital-info">
           <span class="digital-label">FACEBOOK PAGE</span>
           <span class="digital-value">Robiul Islam</span>
@@ -1218,7 +1294,9 @@ alt="Md. Robiul Islam">
       <a class="digital-card brand-instagram"
          href="https://www.instagram.com/rabiulislam8000"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-instagram"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-instagram"></i>
+        </span>
         <span class="digital-info">
           <span class="digital-label">INSTAGRAM</span>
           <span class="digital-value">@rabiulislam8000</span>
@@ -1229,7 +1307,9 @@ alt="Md. Robiul Islam">
       <a class="digital-card brand-youtube"
          href="https://youtube.com/@robiulislam-96"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-youtube"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-youtube"></i>
+        </span>
         <span class="digital-info">
           <span class="digital-label">YOUTUBE CHANNEL</span>
           <span class="digital-value">@robiulislam-96</span>
@@ -1240,7 +1320,9 @@ alt="Md. Robiul Islam">
       <a class="digital-card brand-tiktok"
          href="https://www.tiktok.com/@robiulislam3341"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-tiktok"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-tiktok"></i>
+        </span>
         <span class="digital-info">
           <span class="digital-label">TIKTOK</span>
           <span class="digital-value">@robiulislam3341</span>
@@ -1251,7 +1333,9 @@ alt="Md. Robiul Islam">
       <a class="digital-card brand-threads"
          href="https://www.threads.com/@rabiulislam8000"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-threads"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-threads"></i>
+        </span>
         <span class="digital-info">
           <span class="digital-label">THREADS</span>
           <span class="digital-value">@rabiulislam8000</span>
@@ -1260,12 +1344,15 @@ alt="Md. Robiul Islam">
       </a>
 
       <!-- FUTURE SOCIAL MEDIA ADDING PLACE
-      নতুন সোশ্যাল মিডিয়া যোগ করতে এই নমুনা কপি করুন।
+      নতুন Social Media যোগ করতে এই কার্ড কপি করুন।
+      href, logo class, icon এবং নাম পরিবর্তন করুন।
 
       <a class="digital-card brand-facebook"
          href="আপনার-নতুন-লিংক"
          target="_blank" rel="noopener noreferrer">
-        <span class="digital-icon"><i class="fa-brands fa-facebook"></i></span>
+        <span class="digital-icon">
+          <i class="fa-brands fa-facebook"></i>
+        </span>
         <span class="digital-info">
           <span class="digital-label">NEW SOCIAL MEDIA</span>
           <span class="digital-value">আপনার নাম</span>
@@ -1276,9 +1363,15 @@ alt="Md. Robiul Islam">
 
     </div>
 
+    <div class="digital-add-note">
+      <strong>➕ Future Contact & Social Media</strong><br>
+      ভবিষ্যতে নতুন WhatsApp, মোবাইল নম্বর, ইমেইল অথবা
+      সোশ্যাল মিডিয়া যোগ করার জন্য এই কোডে আলাদা জায়গা রাখা হয়েছে।
+    </div>
+
     <div class="digital-thanks">
-      Thank You for Visiting My Website.<br>
-      আমার ওয়েবসাইট ভিজিট করার জন্য আন্তরিক ধন্যবাদ। ❤️
+      THANK YOU FOR VISITING MY WEBSITE ❤️<br>
+      আমার ওয়েবসাইট ভিজিট করার জন্য আন্তরিক ধন্যবাদ।
     </div>
 
   </div>
